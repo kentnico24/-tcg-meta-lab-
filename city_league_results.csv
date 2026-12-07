@@ -1,4 +1,692 @@
 key,date,prefecture,shop,rank,deck,player,event_url,decklist_url
+5393:9,2026-12-06,Yamaguchi,ドラグーン周南,10,garchomp roserade,バックン父,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79914
+5393:8,2026-12-06,Yamaguchi,ドラグーン周南,9,slowking kangaskhan-mega,よーうぉーかー,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79913
+5393:7,2026-12-06,Yamaguchi,ドラグーン周南,8,kangaskhan-mega talonflame,海.com,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79912
+5393:6,2026-12-06,Yamaguchi,ドラグーン周南,7,alakazam dudunsparce,じん、,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79911
+5393:5,2026-12-06,Yamaguchi,ドラグーン周南,6,kangaskhan-mega rayquaza-mega,ミニトマト,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79910
+5393:4,2026-12-06,Yamaguchi,ドラグーン周南,5,metagross lucario-mega-z,ライス,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79909
+5393:3,2026-12-06,Yamaguchi,ドラグーン周南,4,dragapult blaziken,しろいねぎ,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79908
+5393:2,2026-12-06,Yamaguchi,ドラグーン周南,3,lucario-mega-z dusknoir,radcliffe,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79907
+5393:15,2026-12-06,Yamaguchi,ドラグーン周南,16,slowking kangaskhan-mega,ふぁぷ,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79918
+5393:14,2026-12-06,Yamaguchi,ドラグーン周南,15,garchomp roserade,かじ,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79917
+5393:13,2026-12-06,Yamaguchi,ドラグーン周南,14,metagross lucario-mega-z,やきめし,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79916
+5393:12,2026-12-06,Yamaguchi,ドラグーン周南,13,metagross excadrill-mega,まい,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79915
+5393:11,2026-12-06,Yamaguchi,ドラグーン周南,12,ogerpon arboliva,タイジ@,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/78822
+5393:10,2026-12-06,Yamaguchi,ドラグーン周南,11,dragapult,タマダロス,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/77553
+5393:1,2026-12-06,Yamaguchi,ドラグーン周南,2,slowking kangaskhan-mega,りうむ。,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/75228
+5393:0,2026-12-06,Yamaguchi,ドラグーン周南,1,lucario-mega-z metagross,ゲリー,https://limitlesstcg.com/tournaments/jp/5393,https://limitlesstcg.com/decks/list/jp/79906
+5392:9,2026-12-06,Tokushima,ビデオ100　徳島藍住店,10,metagross excadrill-mega,ガンチ,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79900
+5392:8,2026-12-06,Tokushima,ビデオ100　徳島藍住店,9,dragapult,カオル,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/74842
+5392:7,2026-12-06,Tokushima,ビデオ100　徳島藍住店,8,greninja-mega froslass-mega,しょう,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79899
+5392:6,2026-12-06,Tokushima,ビデオ100　徳島藍住店,7,dragapult,ジャグラー,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79898
+5392:5,2026-12-06,Tokushima,ビデオ100　徳島藍住店,6,crustle kangaskhan-mega,ユウスケ,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79897
+5392:4,2026-12-06,Tokushima,ビデオ100　徳島藍住店,5,dragapult,さらみ,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79896
+5392:3,2026-12-06,Tokushima,ビデオ100　徳島藍住店,4,slowking kangaskhan-mega,モジャ,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79895
+5392:2,2026-12-06,Tokushima,ビデオ100　徳島藍住店,3,metagross excadrill-mega,ロケット団のキーチ,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79894
+5392:15,2026-12-06,Tokushima,ビデオ100　徳島藍住店,16,lucario-mega solrock,モヤ,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79905
+5392:14,2026-12-06,Tokushima,ビデオ100　徳島藍住店,15,seaking thwackey,ryo-z,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79904
+5392:13,2026-12-06,Tokushima,ビデオ100　徳島藍住店,14,noctowl flareon,ぷっちょくん,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79903
+5392:12,2026-12-06,Tokushima,ビデオ100　徳島藍住店,13,seaking thwackey,紳士,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79902
+5392:11,2026-12-06,Tokushima,ビデオ100　徳島藍住店,12,dragapult dudunsparce,福嶋,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/76077
+5392:10,2026-12-06,Tokushima,ビデオ100　徳島藍住店,11,metagross excadrill-mega,万,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79901
+5392:1,2026-12-06,Tokushima,ビデオ100　徳島藍住店,2,kangaskhan-mega ogerpon,コニシ,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79598
+5392:0,2026-12-06,Tokushima,ビデオ100　徳島藍住店,1,flareon noctowl,KASAGO,https://limitlesstcg.com/tournaments/jp/5392,https://limitlesstcg.com/decks/list/jp/79893
+5391:9,2026-12-06,Aichi,ブックオフ　西尾下町店,10,sharpedo-mega toxtricity,ナナシビト,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79887
+5391:8,2026-12-06,Aichi,ブックオフ　西尾下町店,9,slowking kangaskhan-mega,こーいち,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79886
+5391:7,2026-12-06,Aichi,ブックオフ　西尾下町店,8,dragapult blaziken,べい,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79885
+5391:6,2026-12-06,Aichi,ブックオフ　西尾下町店,7,dragapult dusknoir,まさ,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79884
+5391:5,2026-12-06,Aichi,ブックオフ　西尾下町店,6,dragapult dudunsparce,ガイ,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/72931
+5391:4,2026-12-06,Aichi,ブックオフ　西尾下町店,5,mew kangaskhan-mega,けーや,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79883
+5391:3,2026-12-06,Aichi,ブックオフ　西尾下町店,4,archaludon dudunsparce,ギドラ,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79882
+5391:2,2026-12-06,Aichi,ブックオフ　西尾下町店,3,lucario-mega dudunsparce,こだわりメガネ,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79881
+5391:15,2026-12-06,Aichi,ブックオフ　西尾下町店,16,metagross lucario-mega-z,こーくん,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79892
+5391:14,2026-12-06,Aichi,ブックオフ　西尾下町店,15,zoroark pecharunt,だんごむし,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79891
+5391:13,2026-12-06,Aichi,ブックオフ　西尾下町店,14,slowking kangaskhan-mega,オメガ,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79890
+5391:12,2026-12-06,Aichi,ブックオフ　西尾下町店,13,sharpedo-mega toxtricity,ぴのまる,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79889
+5391:11,2026-12-06,Aichi,ブックオフ　西尾下町店,12,ogerpon arboliva,明智サンダー,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79888
+5391:10,2026-12-06,Aichi,ブックオフ　西尾下町店,11,alakazam dudunsparce,たるたる,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/77618
+5391:1,2026-12-06,Aichi,ブックオフ　西尾下町店,2,dragapult dusknoir,てんごく,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79880
+5391:0,2026-12-06,Aichi,ブックオフ　西尾下町店,1,dragapult blaziken,ドラパルト,https://limitlesstcg.com/tournaments/jp/5391,https://limitlesstcg.com/decks/list/jp/79879
+5390:9,2026-12-06,Hyōgo,カードショップ　ラフテリア,10,metagross lucario-mega-z,バニヤマ,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79872
+5390:8,2026-12-06,Hyōgo,カードショップ　ラフテリア,9,dragapult dusknoir,かじんちゅ,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79871
+5390:7,2026-12-06,Hyōgo,カードショップ　ラフテリア,8,lucario-mega-z blaziken,くぼ,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79870
+5390:6,2026-12-06,Hyōgo,カードショップ　ラフテリア,7,ogerpon hydrapple,さくけい,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79869
+5390:5,2026-12-06,Hyōgo,カードショップ　ラフテリア,6,greninja dusknoir,のす,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79868
+5390:4,2026-12-06,Hyōgo,カードショップ　ラフテリア,5,metagross lucario-mega-z,リッキー,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79867
+5390:3,2026-12-06,Hyōgo,カードショップ　ラフテリア,4,metagross genesect,スノウマン,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79866
+5390:2,2026-12-06,Hyōgo,カードショップ　ラフテリア,3,thwackey seaking,くにし,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79865
+5390:15,2026-12-06,Hyōgo,カードショップ　ラフテリア,16,mew starmie-mega,みずまるお,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79878
+5390:14,2026-12-06,Hyōgo,カードショップ　ラフテリア,15,banette dudunsparce,ゲッスン,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79877
+5390:13,2026-12-06,Hyōgo,カードショップ　ラフテリア,14,dragapult,さいふぁ,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79876
+5390:12,2026-12-06,Hyōgo,カードショップ　ラフテリア,13,ceruledge,228,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79875
+5390:11,2026-12-06,Hyōgo,カードショップ　ラフテリア,12,typhlosion drakloak,はなみ,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79874
+5390:10,2026-12-06,Hyōgo,カードショップ　ラフテリア,11,zoroark pecharunt,モッツ,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79873
+5390:1,2026-12-06,Hyōgo,カードショップ　ラフテリア,2,lucario-mega-z dusknoir,ハイネ,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79864
+5390:0,2026-12-06,Hyōgo,カードショップ　ラフテリア,1,kangaskhan-mega rayquaza-mega,あお,https://limitlesstcg.com/tournaments/jp/5390,https://limitlesstcg.com/decks/list/jp/79863
+5389:9,2026-12-06,Tottori,カードボックスアリオン皆生店,10,greninja dusknoir,カッシー,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79857
+5389:8,2026-12-06,Tottori,カードボックスアリオン皆生店,9,metagross lucario-mega-z,かじゅ,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79856
+5389:7,2026-12-06,Tottori,カードボックスアリオン皆生店,8,dragapult dusknoir,しらす,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/72519
+5389:6,2026-12-06,Tottori,カードボックスアリオン皆生店,7,alakazam dudunsparce,アラくん,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79855
+5389:5,2026-12-06,Tottori,カードボックスアリオン皆生店,6,dragapult blaziken,しぐれ,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/78592
+5389:4,2026-12-06,Tottori,カードボックスアリオン皆生店,5,dragapult dudunsparce,タルタルソース,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/76883
+5389:3,2026-12-06,Tottori,カードボックスアリオン皆生店,4,lucario-mega dudunsparce,かつ,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79854
+5389:2,2026-12-06,Tottori,カードボックスアリオン皆生店,3,kangaskhan-mega rayquaza-mega,しう,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79853
+5389:15,2026-12-06,Tottori,カードボックスアリオン皆生店,16,garchomp roserade,めいぬ,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79862
+5389:14,2026-12-06,Tottori,カードボックスアリオン皆生店,15,azumarill drakloak,njpw,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79861
+5389:13,2026-12-06,Tottori,カードボックスアリオン皆生店,14,metagross excadrill-mega,アキ,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79860
+5389:12,2026-12-06,Tottori,カードボックスアリオン皆生店,13,metagross excadrill-mega,ケイカ,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79859
+5389:11,2026-12-06,Tottori,カードボックスアリオン皆生店,12,dragapult dusknoir,やよい,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/78939
+5389:10,2026-12-06,Tottori,カードボックスアリオン皆生店,11,ogerpon hydrapple,メル,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79858
+5389:1,2026-12-06,Tottori,カードボックスアリオン皆生店,2,metagross lucario-mega-z,monaka,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/79852
+5389:0,2026-12-06,Tottori,カードボックスアリオン皆生店,1,honchkrow porygon2,パレス,https://limitlesstcg.com/tournaments/jp/5389,https://limitlesstcg.com/decks/list/jp/77006
+5388:9,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,10,kangaskhan-mega rayquaza-mega,はつき,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79846
+5388:8,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,9,typhlosion toucannon,Ham.,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79845
+5388:7,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,8,dragapult dudunsparce,りんと,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/77822
+5388:6,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,7,kangaskhan-mega crustle,コダマ,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79844
+5388:5,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,6,dragapult dusknoir,Kamui☆,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/73423
+5388:4,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,5,metagross lucario-mega-z,へぐリン,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79843
+5388:3,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,4,garchomp roserade,ひだこ,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79842
+5388:2,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,3,dragapult,たっちゅ,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79841
+5388:15,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,16,dragapult blaziken,まさと,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79851
+5388:14,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,15,dragapult,竹本,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/74842
+5388:13,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,14,dragapult blaziken,酒クズ,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79850
+5388:12,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,13,grimmsnarl munkidori,くまさん,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79849
+5388:11,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,12,froslass-mega starmie-mega,ゆうき,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79848
+5388:10,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,11,froslass-mega starmie-mega,いーちゃん！,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79847
+5388:1,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,2,ogerpon hydrapple,ネコイ,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79840
+5388:0,2026-12-06,Miyazaki,カードショップ＠ほ～む。宮崎店,1,dipplin thwackey,３３１０,https://limitlesstcg.com/tournaments/jp/5388,https://limitlesstcg.com/decks/list/jp/79839
+5387:9,2026-12-06,Okinawa,カードスタジアム小禄店,10,dragapult dusknoir,とりかい,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79833
+5387:8,2026-12-06,Okinawa,カードスタジアム小禄店,9,zoroark,シンシャ,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79832
+5387:7,2026-12-06,Okinawa,カードスタジアム小禄店,8,kangaskhan-mega meowth,マー,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79831
+5387:6,2026-12-06,Okinawa,カードスタジアム小禄店,7,dragapult blaziken,ハピ,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79830
+5387:5,2026-12-06,Okinawa,カードスタジアム小禄店,6,dragapult blaziken,あかたく,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/73511
+5387:4,2026-12-06,Okinawa,カードスタジアム小禄店,5,lucario-mega solrock,ゆったー,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79829
+5387:3,2026-12-06,Okinawa,カードスタジアム小禄店,4,kangaskhan-mega crustle,ミカン,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79828
+5387:2,2026-12-06,Okinawa,カードスタジアム小禄店,3,dragapult,ケイト,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/76929
+5387:15,2026-12-06,Okinawa,カードスタジアム小禄店,16,grimmsnarl munkidori,さときち,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79838
+5387:14,2026-12-06,Okinawa,カードスタジアム小禄店,15,dragapult dudunsparce,やまこう,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/78192
+5387:13,2026-12-06,Okinawa,カードスタジアム小禄店,14,ogerpon arboliva,SIKI,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79837
+5387:12,2026-12-06,Okinawa,カードスタジアム小禄店,13,metagross lucario-mega-z,エケコ,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79836
+5387:11,2026-12-06,Okinawa,カードスタジアム小禄店,12,dusknoir kangaskhan-mega,くまたろう,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79835
+5387:10,2026-12-06,Okinawa,カードスタジアム小禄店,11,kangaskhan-mega rayquaza-mega,うすしお,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79834
+5387:1,2026-12-06,Okinawa,カードスタジアム小禄店,2,metagross lucario-mega-z,Tatsu,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79827
+5387:0,2026-12-06,Okinawa,カードスタジアム小禄店,1,lucario-mega solrock,なお,https://limitlesstcg.com/tournaments/jp/5387,https://limitlesstcg.com/decks/list/jp/79826
+5386:7,2026-12-06,Nagasaki,遊ING浜町店,8,dragapult dudunsparce,かけさん,https://limitlesstcg.com/tournaments/jp/5386,https://limitlesstcg.com/decks/list/jp/76077
+5386:6,2026-12-06,Nagasaki,遊ING浜町店,7,metagross excadrill-mega,未来,https://limitlesstcg.com/tournaments/jp/5386,https://limitlesstcg.com/decks/list/jp/79825
+5386:5,2026-12-06,Nagasaki,遊ING浜町店,6,lucario-mega-z metagross,あっちょ,https://limitlesstcg.com/tournaments/jp/5386,https://limitlesstcg.com/decks/list/jp/79824
+5386:4,2026-12-06,Nagasaki,遊ING浜町店,5,meganium-mega ogerpon,モナカ,https://limitlesstcg.com/tournaments/jp/5386,https://limitlesstcg.com/decks/list/jp/79823
+5386:3,2026-12-06,Nagasaki,遊ING浜町店,4,starmie-mega mew,シガナ,https://limitlesstcg.com/tournaments/jp/5386,https://limitlesstcg.com/decks/list/jp/79822
+5386:2,2026-12-06,Nagasaki,遊ING浜町店,3,kangaskhan-mega ogerpon,なえとる。,https://limitlesstcg.com/tournaments/jp/5386,https://limitlesstcg.com/decks/list/jp/79821
+5386:1,2026-12-06,Nagasaki,遊ING浜町店,2,lucario-mega dudunsparce,かなや,https://limitlesstcg.com/tournaments/jp/5386,https://limitlesstcg.com/decks/list/jp/79820
+5386:0,2026-12-06,Nagasaki,遊ING浜町店,1,dragapult kangaskhan-mega,さちよ,https://limitlesstcg.com/tournaments/jp/5386,https://limitlesstcg.com/decks/list/jp/79819
+5385:9,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,10,garchomp roserade,フェイゼ,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79812
+5385:8,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,9,zoroark pecharunt,てぃっど,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79811
+5385:7,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,8,metagross lucario-mega-z,りょつ,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79810
+5385:6,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,7,kangaskhan-mega talonflame,ひじり,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79809
+5385:5,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,6,zoroark darmanitan,ゆうせい,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79808
+5385:4,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,5,dragapult dusknoir,あさぎ,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79807
+5385:3,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,4,greninja-mega dragapult,百足覚醒(ムカデカクセイ),https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79806
+5385:2,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,3,garchomp roserade,セイータ,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79805
+5385:15,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,16,slowking kangaskhan-mega,くろろん,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79818
+5385:14,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,15,dragapult dusknoir,じゅん,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79817
+5385:13,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,14,dudunsparce lopunny-mega,もくろー,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79816
+5385:12,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,13,banette dudunsparce,アカバ,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79815
+5385:11,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,12,slowking kangaskhan-mega,あぶ,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79814
+5385:10,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,11,raging-bolt ogerpon,しーたん,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79813
+5385:1,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,2,meganium-mega ogerpon,カジ,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79804
+5385:0,2026-12-06,Ehime,カードゲームショップ　オレタン松山店,1,dragapult dusknoir,H.N,https://limitlesstcg.com/tournaments/jp/5385,https://limitlesstcg.com/decks/list/jp/79803
+5384:9,2026-12-06,Kyōto,カードボックス京都店,10,starmie-mega froslass-mega,マリル田中,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79796
+5384:8,2026-12-06,Kyōto,カードボックス京都店,9,metagross lucario-mega-z,かっしゃん。,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79795
+5384:7,2026-12-06,Kyōto,カードボックス京都店,8,typhlosion,けんけん,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79794
+5384:6,2026-12-06,Kyōto,カードボックス京都店,7,metagross excadrill-mega,しましま,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79793
+5384:5,2026-12-06,Kyōto,カードボックス京都店,6,dusknoir kangaskhan-mega,くろず,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79792
+5384:4,2026-12-06,Kyōto,カードボックス京都店,5,lucario-mega-z bastiodon,カズ,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79791
+5384:3,2026-12-06,Kyōto,カードボックス京都店,4,slowking kangaskhan-mega,てぃー,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/78664
+5384:2,2026-12-06,Kyōto,カードボックス京都店,3,kangaskhan-mega ogerpon,F,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79790
+5384:15,2026-12-06,Kyōto,カードボックス京都店,16,metagross lucario-mega-z,れお,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79802
+5384:14,2026-12-06,Kyōto,カードボックス京都店,15,metagross excadrill-mega,ゆうD,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79801
+5384:13,2026-12-06,Kyōto,カードボックス京都店,14,kangaskhan-mega mew,かっちゃん,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79800
+5384:12,2026-12-06,Kyōto,カードボックス京都店,13,metagross lucario-mega-z,アヤユウ,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79799
+5384:11,2026-12-06,Kyōto,カードボックス京都店,12,sharpedo-mega pecharunt,しょーご,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79798
+5384:10,2026-12-06,Kyōto,カードボックス京都店,11,garchomp roserade,テト,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79797
+5384:1,2026-12-06,Kyōto,カードボックス京都店,2,dusknoir kangaskhan-mega,すい,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79789
+5384:0,2026-12-06,Kyōto,カードボックス京都店,1,metagross lucario-mega-z,ユウ,https://limitlesstcg.com/tournaments/jp/5384,https://limitlesstcg.com/decks/list/jp/79788
+5383:9,2026-12-06,Ōsaka,トイコンプ高槻店,10,banette dudunsparce,ペテ,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79782
+5383:8,2026-12-06,Ōsaka,トイコンプ高槻店,9,zoroark pecharunt,リョー,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79781
+5383:7,2026-12-06,Ōsaka,トイコンプ高槻店,8,lucario-mega-z metagross,いけの,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79780
+5383:6,2026-12-06,Ōsaka,トイコンプ高槻店,7,dragapult blaziken,ジョン,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79779
+5383:5,2026-12-06,Ōsaka,トイコンプ高槻店,6,thwackey dipplin,ゆーと,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79778
+5383:4,2026-12-06,Ōsaka,トイコンプ高槻店,5,kangaskhan-mega rayquaza-mega,お水,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79777
+5383:3,2026-12-06,Ōsaka,トイコンプ高槻店,4,ogerpon arboliva,にゅう,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79776
+5383:2,2026-12-06,Ōsaka,トイコンプ高槻店,3,metagross excadrill-mega,Fea,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79775
+5383:15,2026-12-06,Ōsaka,トイコンプ高槻店,16,dragapult,たぐっちゃん,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79787
+5383:14,2026-12-06,Ōsaka,トイコンプ高槻店,15,zoroark pecharunt,こみー,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79786
+5383:13,2026-12-06,Ōsaka,トイコンプ高槻店,14,dragapult,みやびや,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/77329
+5383:12,2026-12-06,Ōsaka,トイコンプ高槻店,13,banette dudunsparce,アセチルサリチル酸,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79785
+5383:11,2026-12-06,Ōsaka,トイコンプ高槻店,12,kangaskhan-mega meowth,わかめん,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79784
+5383:10,2026-12-06,Ōsaka,トイコンプ高槻店,11,grimmsnarl froslass,ハツカ,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79783
+5383:1,2026-12-06,Ōsaka,トイコンプ高槻店,2,honchkrow porygon2,ごーやんまーくつー,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79774
+5383:0,2026-12-06,Ōsaka,トイコンプ高槻店,1,slowking kangaskhan-mega,あべ,https://limitlesstcg.com/tournaments/jp/5383,https://limitlesstcg.com/decks/list/jp/79773
+5382:9,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,10,lucario-mega-z metagross,かゆ,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79767
+5382:8,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,9,ogerpon hydrapple,はくあ,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79766
+5382:7,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,8,flareon jolteon,ゆうか,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79765
+5382:6,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,7,kangaskhan-mega crustle,ふるはた,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79764
+5382:5,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,6,dragapult,栄心,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/74968
+5382:4,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,5,dipplin thwackey,春,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79763
+5382:3,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,4,dragapult dudunsparce,susana,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79762
+5382:2,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,3,froslass-mega bronzong,やつはし,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79761
+5382:15,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,16,thwackey dipplin,すーる,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79772
+5382:14,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,15,metagross lucario-mega-z,たなゴーリ,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79771
+5382:13,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,14,dragapult blaziken,よう,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79116
+5382:12,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,13,metagross lucario-mega-z,コジマ,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79770
+5382:11,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,12,ceruledge,guro,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79769
+5382:10,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,11,metagross lucario-mega-z,ちゃみ,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79768
+5382:1,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,2,dragapult blaziken,やま,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79760
+5382:0,2026-12-06,Aichi,王の洞窟jr.　一宮２２号バイパス店,1,dragapult,アンク,https://limitlesstcg.com/tournaments/jp/5382,https://limitlesstcg.com/decks/list/jp/79759
+5381:9,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,10,lucario-mega dudunsparce,しゅん,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79752
+5381:8,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,9,dudunsparce froslass-mega,たっつん＋,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79751
+5381:7,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,8,dragapult dudunsparce,ヒロ,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79750
+5381:6,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,7,dragapult dudunsparce,スイレン,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79750
+5381:5,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,6,lucario-mega hariyama,絵フォト,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79749
+5381:4,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,5,ogerpon meowth,tsune,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79748
+5381:3,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,4,kangaskhan-mega latias,テラ,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79747
+5381:2,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,3,dragapult dudunsparce,よめ,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79746
+5381:15,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,16,lucario-mega-z metagross,タニキ,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79758
+5381:14,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,15,garchomp roserade,ようろう,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79757
+5381:13,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,14,ceruledge,たくみん,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79756
+5381:12,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,13,dragapult blaziken,ごま,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79755
+5381:11,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,12,ogerpon hydrapple,こっこ,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79754
+5381:10,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,11,zoroark cinderace,れん,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79753
+5381:1,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,2,zoroark,たかしん,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/77852
+5381:0,2026-12-06,Fukui,【CARDBOX】Super KaBoS 二の宮本店,1,metagross excadrill-mega,デネボラ,https://limitlesstcg.com/tournaments/jp/5381,https://limitlesstcg.com/decks/list/jp/79745
+5380:9,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,10,lucario-mega dudunsparce,あつや,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79740
+5380:8,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,9,kangaskhan-mega meowth,KUMA,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79739
+5380:7,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,8,dragapult blaziken,のすけ,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79491
+5380:6,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,7,kangaskhan-mega slowking,シオン,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79738
+5380:5,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,6,metagross excadrill-mega,ひぃ,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79737
+5380:4,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,5,metagross excadrill-mega,とーる,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79736
+5380:3,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,4,metagross lucario-mega-z,しろ,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79735
+5380:2,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,3,kangaskhan-mega rayquaza-mega,定食さん,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79734
+5380:15,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,16,metagross lucario-mega-z,ベル推しニキ,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79744
+5380:14,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,15,banette sinistcha,カラスネコ,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79743
+5380:13,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,14,dragapult,ハセミ,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/74842
+5380:12,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,13,toxtricity munkidori,バンサ,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79742
+5380:11,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,12,honchkrow porygon2,もー,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/70470
+5380:10,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,11,garchomp roserade,kana,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79741
+5380:1,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,2,zoroark pecharunt,みやーも,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/79733
+5380:0,2026-12-06,Niigata,トイニティ長岡E・PLAZA店,1,alakazam dudunsparce,たあああ,https://limitlesstcg.com/tournaments/jp/5380,https://limitlesstcg.com/decks/list/jp/77130
+5379:9,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,10,kangaskhan-mega ogerpon,ガウシー,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79726
+5379:8,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,9,dragapult dudunsparce,クッキー,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79725
+5379:7,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,8,ogerpon kangaskhan-mega,ちくわ,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79724
+5379:6,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,7,slowking kangaskhan-mega,あひるさん,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79723
+5379:5,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,6,dragapult blaziken,にんべん,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79116
+5379:4,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,5,noctowl ogerpon-wellspring,むさし,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79722
+5379:3,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,4,dragapult dudunsparce,PK,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79721
+5379:2,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,3,dragapult,さいとう,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79720
+5379:15,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,16,honchkrow porygon2,でーすみ,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79732
+5379:14,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,15,hydreigon blaziken,マナナ,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79731
+5379:13,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,14,dragapult blaziken,くろぇ,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79730
+5379:12,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,13,kangaskhan-mega crustle,たくわん,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79729
+5379:11,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,12,ogerpon kangaskhan-mega,ヒラ,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79728
+5379:10,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,11,lucario-mega solrock,せきお,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79727
+5379:1,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,2,dragapult blaziken,ほほやま,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/77003
+5379:0,2026-12-06,Tōkyō,トーナメントセンターバトロコ　高田馬場,1,garchomp roserade,KT,https://limitlesstcg.com/tournaments/jp/5379,https://limitlesstcg.com/decks/list/jp/79719
+5378:9,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,10,greninja dusknoir,トマトマン,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79713
+5378:8,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,9,dragapult,しあ,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79712
+5378:7,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,8,lucario-mega dudunsparce,みっくん,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79711
+5378:6,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,7,dragapult blaziken,しんそん,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79710
+5378:5,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,6,lucario-mega-z metagross,ミズ,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79709
+5378:4,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,5,grimmsnarl munkidori,GEN,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79708
+5378:3,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,4,meganium-mega ogerpon,レイコウ,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79707
+5378:2,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,3,gengar-mega toxtricity,スレ,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79706
+5378:15,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,16,dudunsparce lopunny-mega,K.C.,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79718
+5378:14,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,15,metagross excadrill-mega,シャケ缶,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79717
+5378:13,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,14,blaziken zoroark,ワッタル♾️,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79716
+5378:12,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,13,dragapult,V,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/77129
+5378:11,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,12,kangaskhan-mega jolteon,Ryo,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79715
+5378:10,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,11,metagross lucario-mega-z,シン,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79714
+5378:1,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,2,dragapult blaziken,よしこた,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79705
+5378:0,2026-12-06,Chiba,TSUTAYA BOOKSTORE　そよら成田ニュータウン,1,kangaskhan-mega rayquaza-mega,リョウ,https://limitlesstcg.com/tournaments/jp/5378,https://limitlesstcg.com/decks/list/jp/79704
+5377:9,2026-12-06,Saitama,TSUTAYAレイクタウン,10,alakazam dudunsparce,Pさん,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79698
+5377:8,2026-12-06,Saitama,TSUTAYAレイクタウン,9,dragapult,ぽんすけY,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79697
+5377:7,2026-12-06,Saitama,TSUTAYAレイクタウン,8,dudunsparce froslass-mega,やどんぱん,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79696
+5377:6,2026-12-06,Saitama,TSUTAYAレイクタウン,7,lucario-mega dudunsparce,はまち,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79695
+5377:5,2026-12-06,Saitama,TSUTAYAレイクタウン,6,lucario-mega-z metagross,やざわ(あいちゃん推し♡),https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79694
+5377:4,2026-12-06,Saitama,TSUTAYAレイクタウン,5,dragapult blaziken,たく,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79693
+5377:3,2026-12-06,Saitama,TSUTAYAレイクタウン,4,kangaskhan-mega rayquaza-mega,ゴン,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79692
+5377:2,2026-12-06,Saitama,TSUTAYAレイクタウン,3,dudunsparce starmie-mega,じょせふ,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79691
+5377:15,2026-12-06,Saitama,TSUTAYAレイクタウン,16,dragapult blaziken,みどりん,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79703
+5377:14,2026-12-06,Saitama,TSUTAYAレイクタウン,15,metagross excadrill-mega,僕なんなん,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79702
+5377:13,2026-12-06,Saitama,TSUTAYAレイクタウン,14,kangaskhan-mega rayquaza-mega,しゃけ,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79701
+5377:12,2026-12-06,Saitama,TSUTAYAレイクタウン,13,dusknoir kangaskhan-mega,ルビーかつお,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79700
+5377:11,2026-12-06,Saitama,TSUTAYAレイクタウン,12,metagross excadrill-mega,ツルギ,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79699
+5377:10,2026-12-06,Saitama,TSUTAYAレイクタウン,11,kangaskhan-mega meowth,あっしー,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79136
+5377:1,2026-12-06,Saitama,TSUTAYAレイクタウン,2,lucario-mega dudunsparce,サト,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79690
+5377:0,2026-12-06,Saitama,TSUTAYAレイクタウン,1,dragapult,ともちょ,https://limitlesstcg.com/tournaments/jp/5377,https://limitlesstcg.com/decks/list/jp/79689
+5376:9,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,10,typhlosion drakloak,ポケデッパ,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79682
+5376:8,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,9,dragapult,しょとる,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/74842
+5376:7,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,8,toxtricity pecharunt,スカラベ,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79681
+5376:6,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,7,lucario-mega solrock,いのりょー,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79680
+5376:5,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,6,lucario-mega-z metagross,そう,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79679
+5376:4,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,5,garchomp roserade,のん,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79678
+5376:3,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,4,garchomp roserade,ちょんぴ,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79677
+5376:2,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,3,alakazam dusknoir,タケシ,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79676
+5376:15,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,16,alakazam dudunsparce,レーシャン,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79688
+5376:14,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,15,typhlosion drakloak,ヤマ,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79687
+5376:13,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,14,metagross excadrill-mega,アマノクン,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79686
+5376:12,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,13,metagross excadrill-mega,モノクロso,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79685
+5376:11,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,12,dusknoir bronzong,URU,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79684
+5376:10,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,11,kangaskhan-mega rayquaza-mega,icarus,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79683
+5376:1,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,2,dragapult dusknoir,しーも,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79675
+5376:0,2026-12-06,Hokkaido,フルコンプPLAYERS CENTER札幌駅前店,1,banette dudunsparce,ツヴァイ,https://limitlesstcg.com/tournaments/jp/5376,https://limitlesstcg.com/decks/list/jp/79674
+5375:9,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,10,slowking kangaskhan-mega,グラタン,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79668
+5375:8,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,9,zoroark pecharunt,ゆっこ,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79667
+5375:7,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,8,lucario-mega-z metagross,広楽,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79666
+5375:6,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,7,ceruledge,ばんばん,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79665
+5375:5,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,6,lucario-mega-z metagross,おだ,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79664
+5375:4,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,5,lucario-mega,えすたろう,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79663
+5375:3,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,4,garchomp roserade,ファロック,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79662
+5375:2,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,3,dragapult blaziken,M.K.,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79661
+5375:15,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,16,metagross lucario-mega-z,らま,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79425
+5375:14,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,15,garchomp roserade,いろなす,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79673
+5375:13,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,14,lucario-mega dudunsparce,ざらめ,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79672
+5375:12,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,13,lucario-mega dudunsparce,リューク,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79671
+5375:11,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,12,magcargo ho-oh,92,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79670
+5375:10,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,11,dragapult blaziken,街の戦士,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79669
+5375:1,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,2,persian meowth-galar,うっち〜,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79660
+5375:0,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 立川駅北口店,1,dragapult blaziken,るあ,https://limitlesstcg.com/tournaments/jp/5375,https://limitlesstcg.com/decks/list/jp/79659
+5374:9,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,10,dragapult,ひろと,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79653
+5374:8,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,9,metagross lucario-mega-z,アーク,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79652
+5374:7,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,8,lucario-mega-z metagross,木山裕策,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79651
+5374:6,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,7,dragapult,ニキ,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/77553
+5374:5,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,6,dragapult dudunsparce,しょう肉まん,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/72931
+5374:4,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,5,dusknoir kangaskhan-mega,ﾁﾋﾞﾀﾛ,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79650
+5374:3,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,4,alakazam dudunsparce,ドラメシヤ佐藤,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79649
+5374:2,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,3,alakazam dudunsparce,きゅー,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79648
+5374:15,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,16,kangaskhan-mega jolteon,たく（ひらがな）,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79658
+5374:14,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,15,metagross lucario-mega-z,B3,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79657
+5374:13,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,14,greninja dusknoir,かがり,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79656
+5374:12,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,13,lucario-mega-z metang,オショー,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79655
+5374:11,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,12,dragapult blaziken,ミル,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79528
+5374:10,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,11,greninja-mega kangaskhan-mega,まつ,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79654
+5374:1,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,2,ceruledge solrock,むつごろう,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/79647
+5374:0,2026-12-06,Tōkyō,BOOKOFF SUPER BAZAAR 多摩永山店,1,dragapult,ネジキ,https://limitlesstcg.com/tournaments/jp/5374,https://limitlesstcg.com/decks/list/jp/74842
+5373:7,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,8,dragapult dudunsparce,朝はキツイ,https://limitlesstcg.com/tournaments/jp/5373,https://limitlesstcg.com/decks/list/jp/75281
+5373:6,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,7,dragapult dudunsparce,TG,https://limitlesstcg.com/tournaments/jp/5373,https://limitlesstcg.com/decks/list/jp/79646
+5373:5,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,6,honchkrow porygon2,カカロットの息子,https://limitlesstcg.com/tournaments/jp/5373,https://limitlesstcg.com/decks/list/jp/79645
+5373:4,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,5,dragapult dusknoir,るんば,https://limitlesstcg.com/tournaments/jp/5373,https://limitlesstcg.com/decks/list/jp/72571
+5373:3,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,4,dragapult dusknoir,虚無ネコ,https://limitlesstcg.com/tournaments/jp/5373,https://limitlesstcg.com/decks/list/jp/79644
+5373:2,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,3,lucario-mega-z froslass,おと,https://limitlesstcg.com/tournaments/jp/5373,https://limitlesstcg.com/decks/list/jp/79643
+5373:1,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,2,dragapult dudunsparce,サムギョプ三郎,https://limitlesstcg.com/tournaments/jp/5373,https://limitlesstcg.com/decks/list/jp/79642
+5373:0,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,1,archaludon dudunsparce,ハルトントン,https://limitlesstcg.com/tournaments/jp/5373,https://limitlesstcg.com/decks/list/jp/79641
+5372:9,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,10,greninja dusknoir,しろくま,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79634
+5372:8,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,9,ceruledge,ちびのりだー,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79633
+5372:7,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,8,decidueye dudunsparce,TUCK,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79632
+5372:6,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,7,dragapult blaziken,そーた,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79631
+5372:5,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,6,metagross excadrill-mega,リク,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79630
+5372:4,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,5,alakazam dudunsparce,トーア,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79629
+5372:3,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,4,dragapult blaziken,いっちー,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79628
+5372:2,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,3,seaking thwackey,ひまじん,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79627
+5372:15,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,16,metagross excadrill-mega,Happy,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79640
+5372:14,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,15,lucario-mega dudunsparce,はるいろ,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79639
+5372:13,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,14,alakazam dudunsparce,トトロ,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79638
+5372:12,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,13,grimmsnarl munkidori,こうたろうのいとこ,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79637
+5372:11,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,12,dragapult,イヨ,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79636
+5372:10,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,11,lucario-mega dudunsparce,ショウタ,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79635
+5372:1,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,2,dragapult,楓,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/77220
+5372:0,2026-12-06,Fukuoka,トレカワールド　小倉駅前店,1,dragapult,マヒロ,https://limitlesstcg.com/tournaments/jp/5372,https://limitlesstcg.com/decks/list/jp/79626
+5371:9,2026-12-06,Okayama,TSUTAYA山陽店,10,dragapult dudunsparce,kodai218,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79619
+5371:8,2026-12-06,Okayama,TSUTAYA山陽店,9,ogerpon venusaur-mega,やま,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79618
+5371:7,2026-12-06,Okayama,TSUTAYA山陽店,8,garchomp roserade,ミナト,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79269
+5371:6,2026-12-06,Okayama,TSUTAYA山陽店,7,metagross excadrill-mega,オーラゾーマ,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79617
+5371:5,2026-12-06,Okayama,TSUTAYA山陽店,6,thwackey seaking,そうた。,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79616
+5371:4,2026-12-06,Okayama,TSUTAYA山陽店,5,lucario-mega solrock,イッキー,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79615
+5371:3,2026-12-06,Okayama,TSUTAYA山陽店,4,palafin dudunsparce,taka,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79614
+5371:2,2026-12-06,Okayama,TSUTAYA山陽店,3,metagross lucario-mega-z,ぽーくまん,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79613
+5371:15,2026-12-06,Okayama,TSUTAYA山陽店,16,dusknoir kangaskhan-mega,ンゴ,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79625
+5371:14,2026-12-06,Okayama,TSUTAYA山陽店,15,dragapult dudunsparce,こう,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79624
+5371:13,2026-12-06,Okayama,TSUTAYA山陽店,14,mew starmie-mega,8800Style,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79623
+5371:12,2026-12-06,Okayama,TSUTAYA山陽店,13,typhlosion dudunsparce,えぬまる,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79622
+5371:11,2026-12-06,Okayama,TSUTAYA山陽店,12,meganium-mega ogerpon,イチ,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79621
+5371:10,2026-12-06,Okayama,TSUTAYA山陽店,11,honchkrow porygon2,カステラ,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79620
+5371:1,2026-12-06,Okayama,TSUTAYA山陽店,2,charizard-mega-y kangaskhan-mega,ヨリ,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79612
+5371:0,2026-12-06,Okayama,TSUTAYA山陽店,1,ogerpon arboliva,手紙♪,https://limitlesstcg.com/tournaments/jp/5371,https://limitlesstcg.com/decks/list/jp/79611
+5370:9,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,10,dragapult,カラアゲ,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/75399
+5370:8,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,9,slowking kangaskhan-mega,なり,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79604
+5370:7,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,8,alakazam dudunsparce,やす,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79603
+5370:6,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,7,dragapult blaziken,にし,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79116
+5370:5,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,6,ogerpon hydrapple,はぶ,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79602
+5370:4,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,5,ceruledge,あずま,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79601
+5370:3,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,4,dragapult blaziken,おぐら,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79600
+5370:2,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,3,dudunsparce lopunny-mega,えんちょう,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79599
+5370:15,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,16,metagross lucario-mega-z,ぼんさい,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79610
+5370:14,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,15,slowking kangaskhan-mega,なおと,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79609
+5370:13,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,14,metagross lucario-mega-z,モロ,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79608
+5370:12,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,13,ogerpon hydrapple,とかげ,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79607
+5370:11,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,12,metagross excadrill-mega,バスしょー,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79606
+5370:10,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,11,kangaskhan-mega talonflame,もりしー,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79605
+5370:1,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,2,kangaskhan-mega ogerpon,今津,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/79598
+5370:0,2026-12-06,Hyōgo,トレカショップ竜のしっぽ　姫路店,1,dragapult blaziken,ちびた,https://limitlesstcg.com/tournaments/jp/5370,https://limitlesstcg.com/decks/list/jp/76438
+5369:9,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,10,dragapult cinderace,フカサワ,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79592
+5369:8,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,9,metagross lucario-mega-z,夏目,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79591
+5369:7,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,8,slowking kangaskhan-mega,Piyo,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79590
+5369:6,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,7,metagross excadrill-mega,ユウスケ,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79589
+5369:5,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,6,zoroark,角煮,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79588
+5369:4,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,5,kangaskhan-mega slowking,ラウル,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79587
+5369:3,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,4,ogerpon hydrapple,焔,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79586
+5369:2,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,3,zoroark,アオ,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79585
+5369:15,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,16,lucario-mega solrock,ハチマキバンギラス,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79597
+5369:14,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,15,seaking thwackey,X,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79596
+5369:13,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,14,ogerpon raging-bolt,よっしー,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79595
+5369:12,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,13,lucario-mega lucario-mega-z,コースケ,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79594
+5369:11,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,12,dragapult dudunsparce,ほるす,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/76883
+5369:10,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,11,honchkrow porygon2,しょーたいむ,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79593
+5369:1,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,2,thwackey dipplin,ブン,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79584
+5369:0,2026-12-06,Kanagawa,BOOKOFFSUPERBAZAARノースポート・モール店,1,lucario-mega dudunsparce,てつ,https://limitlesstcg.com/tournaments/jp/5369,https://limitlesstcg.com/decks/list/jp/79583
+5368:9,2026-12-06,Ōsaka,トイコンプ岸和田店,10,alakazam dudunsparce,あっしー,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79576
+5368:8,2026-12-06,Ōsaka,トイコンプ岸和田店,9,thwackey dipplin,ドラパルト,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79575
+5368:7,2026-12-06,Ōsaka,トイコンプ岸和田店,8,lucario-mega-z metagross,あきら,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79574
+5368:6,2026-12-06,Ōsaka,トイコンプ岸和田店,7,thwackey seaking,ゴッドモン,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79573
+5368:5,2026-12-06,Ōsaka,トイコンプ岸和田店,6,dipplin thwackey,オーガポン,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79572
+5368:4,2026-12-06,Ōsaka,トイコンプ岸和田店,5,beedrill dudunsparce,かじりがめ,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79571
+5368:3,2026-12-06,Ōsaka,トイコンプ岸和田店,4,,壬生,https://limitlesstcg.com/tournaments/jp/5368,
+5368:2,2026-12-06,Ōsaka,トイコンプ岸和田店,3,kangaskhan-mega meowth,いに,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79570
+5368:15,2026-12-06,Ōsaka,トイコンプ岸和田店,16,kangaskhan-mega clefairy,けん,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79582
+5368:14,2026-12-06,Ōsaka,トイコンプ岸和田店,15,dragapult blaziken,つっつん,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79581
+5368:13,2026-12-06,Ōsaka,トイコンプ岸和田店,14,dragapult,がんきゅう,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79580
+5368:12,2026-12-06,Ōsaka,トイコンプ岸和田店,13,metagross lucario-mega-z,バシロー,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79579
+5368:11,2026-12-06,Ōsaka,トイコンプ岸和田店,12,ogerpon hydrapple,タツキ,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79578
+5368:10,2026-12-06,Ōsaka,トイコンプ岸和田店,11,lucario-mega hariyama,のの,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79577
+5368:1,2026-12-06,Ōsaka,トイコンプ岸和田店,2,ogerpon hydrapple,ミネズミ,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79569
+5368:0,2026-12-06,Ōsaka,トイコンプ岸和田店,1,metagross revavroom,国産ウニ,https://limitlesstcg.com/tournaments/jp/5368,https://limitlesstcg.com/decks/list/jp/79568
+5367:9,2026-12-06,Kanagawa,ブックオフ　相模大野店,10,kangaskhan-mega ogerpon,きなこもち,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79562
+5367:8,2026-12-06,Kanagawa,ブックオフ　相模大野店,9,ogerpon hydrapple,zerosiki,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79561
+5367:7,2026-12-06,Kanagawa,ブックオフ　相模大野店,8,zoroark pecharunt,つばくろくん,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79560
+5367:6,2026-12-06,Kanagawa,ブックオフ　相模大野店,7,dragapult dudunsparce,ixy,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79559
+5367:5,2026-12-06,Kanagawa,ブックオフ　相模大野店,6,garchomp roserade,はるそめ,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79558
+5367:4,2026-12-06,Kanagawa,ブックオフ　相模大野店,5,azumarill pikachu,エリオ,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79557
+5367:3,2026-12-06,Kanagawa,ブックオフ　相模大野店,4,sharpedo-mega pecharunt,畜ペン,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79556
+5367:2,2026-12-06,Kanagawa,ブックオフ　相模大野店,3,dragapult,片桐,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79555
+5367:15,2026-12-06,Kanagawa,ブックオフ　相模大野店,16,metagross excadrill-mega,ツヅキ,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79567
+5367:14,2026-12-06,Kanagawa,ブックオフ　相模大野店,15,lucario-mega-z metagross,かぼす,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79566
+5367:13,2026-12-06,Kanagawa,ブックオフ　相模大野店,14,lucario-mega-z metagross,とりのす,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79565
+5367:12,2026-12-06,Kanagawa,ブックオフ　相模大野店,13,kangaskhan-mega meowth,なゆき,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79564
+5367:11,2026-12-06,Kanagawa,ブックオフ　相模大野店,12,dragapult dudunsparce,ぐっち,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/72931
+5367:10,2026-12-06,Kanagawa,ブックオフ　相模大野店,11,zoroark,y,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79563
+5367:1,2026-12-06,Kanagawa,ブックオフ　相模大野店,2,metagross lucario-mega-z,じんとう,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79554
+5367:0,2026-12-06,Kanagawa,ブックオフ　相模大野店,1,garchomp roserade,さいり,https://limitlesstcg.com/tournaments/jp/5367,https://limitlesstcg.com/decks/list/jp/79553
+5366:9,2026-12-06,Tochigi,Wonder GOO　足利店,10,slowking kangaskhan-mega,HIRO,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79548
+5366:8,2026-12-06,Tochigi,Wonder GOO　足利店,9,lucario-mega-z dusknoir,はや,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79547
+5366:7,2026-12-06,Tochigi,Wonder GOO　足利店,8,dusknoir lucario-mega-z,やぴ,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79546
+5366:6,2026-12-06,Tochigi,Wonder GOO　足利店,7,dragapult blaziken,コバタ,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79545
+5366:5,2026-12-06,Tochigi,Wonder GOO　足利店,6,ogerpon hydrapple,lime,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79544
+5366:4,2026-12-06,Tochigi,Wonder GOO　足利店,5,typhlosion,オルメル,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79543
+5366:3,2026-12-06,Tochigi,Wonder GOO　足利店,4,toucannon dudunsparce,海津,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79542
+5366:2,2026-12-06,Tochigi,Wonder GOO　足利店,3,kangaskhan-mega ogerpon,なお,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/75757
+5366:15,2026-12-06,Tochigi,Wonder GOO　足利店,16,clefairy kangaskhan-mega,ナカノ,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79552
+5366:14,2026-12-06,Tochigi,Wonder GOO　足利店,15,slowking kangaskhan-mega,たら,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79551
+5366:13,2026-12-06,Tochigi,Wonder GOO　足利店,14,lucario-mega-z dusknoir,setu,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79550
+5366:12,2026-12-06,Tochigi,Wonder GOO　足利店,13,meganium-mega ogerpon,めた,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/74219
+5366:11,2026-12-06,Tochigi,Wonder GOO　足利店,12,garchomp roserade,haru,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79269
+5366:10,2026-12-06,Tochigi,Wonder GOO　足利店,11,kangaskhan-mega ogerpon,Shizuku,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79549
+5366:1,2026-12-06,Tochigi,Wonder GOO　足利店,2,dragapult dudunsparce,kj,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79541
+5366:0,2026-12-06,Tochigi,Wonder GOO　足利店,1,kangaskhan-mega ogerpon,ドリネ,https://limitlesstcg.com/tournaments/jp/5366,https://limitlesstcg.com/decks/list/jp/79540
+5365:9,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,10,dragapult dusknoir,ゆうと,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79534
+5365:8,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,9,metagross excadrill-mega,カンセイ,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79533
+5365:7,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,8,garchomp roserade,セイヤ,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79532
+5365:6,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,7,dudunsparce starmie-mega,アオ,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79531
+5365:5,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,6,dragapult dudunsparce,riku,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79530
+5365:4,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,5,banette dudunsparce,ドミノ,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79529
+5365:3,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,4,dragapult blaziken,ますべー,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79528
+5365:2,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,3,lucario-mega-z metagross,Ｋ,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79527
+5365:15,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,16,dragapult dudunsparce,だんでぃ,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/73418
+5365:14,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,15,lucario-mega-z metagross,おさゆ。,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79539
+5365:13,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,14,metagross excadrill-mega,sin,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79538
+5365:12,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,13,alakazam dudunsparce,ハリー,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79537
+5365:11,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,12,alakazam dudunsparce,reo,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79536
+5365:10,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,11,zoroark,H.K,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79535
+5365:1,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,2,alakazam dusknoir,ひさ,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79526
+5365:0,2026-12-06,Chiba,BOOKOFF SUPER BAZZAR 東千葉祐光店,1,dragapult blaziken,レベル,https://limitlesstcg.com/tournaments/jp/5365,https://limitlesstcg.com/decks/list/jp/79525
+5364:9,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,10,starmie-mega dudunsparce,そーた,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79519
+5364:8,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,9,kangaskhan-mega talonflame,こばりん,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79518
+5364:7,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,8,metagross lucario-mega-z,キルア,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79517
+5364:6,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,7,alakazam dudunsparce,Tk,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79516
+5364:5,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,6,zoroark,おもち,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79515
+5364:4,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,5,ogerpon hydrapple,じゅ,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79514
+5364:3,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,4,typhlosion drakloak,縫/nui,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79513
+5364:2,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,3,greninja dusknoir,委員長,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79512
+5364:15,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,16,dragapult,sk,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/76929
+5364:14,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,15,kangaskhan-mega ogerpon,つぶ,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79524
+5364:13,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,14,kangaskhan-mega crustle,まなと,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79523
+5364:12,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,13,hydrapple ogerpon,おや氏,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79522
+5364:11,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,12,lucario-mega solrock,メロウコーラ,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79521
+5364:10,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,11,garchomp roserade,かい,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79520
+5364:1,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,2,garchomp roserade,K,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79511
+5364:0,2026-12-06,Tōkyō,フルコンプ　PLAYERS CENTER　八王子本店,1,dragapult dusknoir,よぴにてぃ,https://limitlesstcg.com/tournaments/jp/5364,https://limitlesstcg.com/decks/list/jp/79510
+5363:9,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,10,dragapult,おみそすーぷ,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/74842
+5363:8,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,9,dragapult dudunsparce,翔,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79503
+5363:7,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,8,metagross excadrill-mega,ゆめ,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79502
+5363:6,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,7,thwackey dipplin,ハヤト,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/72484
+5363:5,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,6,typhlosion drakloak,きなこの山,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79501
+5363:4,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,5,metagross lucario-mega-z,アルチコ,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79500
+5363:3,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,4,banette sinistcha,モジャ,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79499
+5363:2,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,3,kangaskhan-mega mew,きゅう,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79498
+5363:15,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,16,zoroark,CB,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79509
+5363:14,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,15,honchkrow porygon2,山梨県,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79508
+5363:13,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,14,garchomp roserade,くろまっつお,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79507
+5363:12,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,13,banette sinistcha,とろサーモン,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79506
+5363:11,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,12,slowking kangaskhan-mega,りょーー,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79505
+5363:10,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,11,grimmsnarl froslass-mega,akane-exa,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79504
+5363:1,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,2,alakazam dudunsparce,TSUKAJI,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/79497
+5363:0,2026-12-06,Yamanashi,BOOKOFFSUPERBAZAAR甲府貢川店,1,dragapult,まえこう,https://limitlesstcg.com/tournaments/jp/5363,https://limitlesstcg.com/decks/list/jp/76654
+5362:9,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,10,lucario-mega dudunsparce,Kesi,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79493
+5362:8,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,9,banette dudunsparce,キクさん,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79492
+5362:7,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,8,dragapult blaziken,だゐ,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79491
+5362:6,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,7,charizard-mega-y kangaskhan-mega,とまちゃん,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79490
+5362:5,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,6,banette dudunsparce,空白,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79489
+5362:4,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,5,kangaskhan-mega talonflame,あちゃぱ,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79488
+5362:3,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,4,ogerpon sinistcha,ふみ,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79487
+5362:2,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,3,lucario-mega-z metagross,尾木,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79486
+5362:15,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,16,dragapult blaziken,K,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79108
+5362:14,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,15,dragapult dusknoir,ミライ,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/73874
+5362:13,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,14,lucario-mega,のあ,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79496
+5362:12,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,13,ceruledge,きりん,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/73288
+5362:11,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,12,seaking thwackey,ベルまま,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79495
+5362:10,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,11,crustle kangaskhan-mega,しき,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/79494
+5362:1,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,2,ogerpon arboliva,ぴぃーづか,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/73223
+5362:0,2026-12-06,Tochigi,TSUTAYA Trading Card 宇都宮インターパークビレッジ店,1,dragapult dusknoir,ヒロ,https://limitlesstcg.com/tournaments/jp/5362,https://limitlesstcg.com/decks/list/jp/76297
+5361:9,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,10,lucario-mega hariyama,こた,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79480
+5361:8,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,9,metagross lucario-mega-z,こたパパ,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79479
+5361:7,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,8,thwackey seaking,とこてん,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79478
+5361:6,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,7,slowking kangaskhan-mega,ひで,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79477
+5361:5,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,6,garchomp roserade,youpoke,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/74472
+5361:4,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,5,greninja-mega dudunsparce,雨音雫,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79476
+5361:3,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,4,lopunny-mega dusknoir,おいぬ,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79475
+5361:2,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,3,lucario-mega dudunsparce,じまじま,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79474
+5361:15,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,16,metagross lucario-mega-z,えむえむ,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79485
+5361:14,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,15,ogerpon arboliva,きそん,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79484
+5361:13,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,14,thwackey dipplin,たる,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79483
+5361:12,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,13,slowking kangaskhan-mega,もろこし,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79482
+5361:11,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,12,dragapult,ニックネーム,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/77129
+5361:10,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,11,ogerpon venusaur-mega,カメタン,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79481
+5361:1,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,2,meowth kangaskhan-mega,C4nC3r,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79473
+5361:0,2026-12-06,Ibaraki,Duel Stade Ganryu　ひたち野うしく店,1,metagross excadrill-mega,えびのすけ,https://limitlesstcg.com/tournaments/jp/5361,https://limitlesstcg.com/decks/list/jp/79472
+5360:9,2026-12-06,Yamagata,シーガル　嶋北店,10,gardevoir-mega,バンナイ,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79467
+5360:8,2026-12-06,Yamagata,シーガル　嶋北店,9,thwackey dipplin,クルミ,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/78636
+5360:7,2026-12-06,Yamagata,シーガル　嶋北店,8,metagross excadrill-mega,潔,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79466
+5360:6,2026-12-06,Yamagata,シーガル　嶋北店,7,dipplin thwackey,ぴーまる,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79465
+5360:5,2026-12-06,Yamagata,シーガル　嶋北店,6,garchomp roserade,まさぞう,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79016
+5360:4,2026-12-06,Yamagata,シーガル　嶋北店,5,alakazam dusknoir,とし,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/78583
+5360:3,2026-12-06,Yamagata,シーガル　嶋北店,4,lucario-mega-z metagross,あかさか,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79450
+5360:2,2026-12-06,Yamagata,シーガル　嶋北店,3,kangaskhan-mega ogerpon,ミカゲ,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79464
+5360:15,2026-12-06,Yamagata,シーガル　嶋北店,16,dragapult dudunsparce,りた,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79309
+5360:14,2026-12-06,Yamagata,シーガル　嶋北店,15,dragapult blaziken,ハヤト,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79471
+5360:13,2026-12-06,Yamagata,シーガル　嶋北店,14,kangaskhan-mega ogerpon,ピピロー,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79470
+5360:12,2026-12-06,Yamagata,シーガル　嶋北店,13,ceruledge,おのけん,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79469
+5360:11,2026-12-06,Yamagata,シーガル　嶋北店,12,thwackey seaking,リザードンくん,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79468
+5360:10,2026-12-06,Yamagata,シーガル　嶋北店,11,garchomp roserade,よるせ,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79269
+5360:1,2026-12-06,Yamagata,シーガル　嶋北店,2,grimmsnarl froslass,タフィ,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/74383
+5360:0,2026-12-06,Yamagata,シーガル　嶋北店,1,lucario-mega hariyama,パンやん,https://limitlesstcg.com/tournaments/jp/5360,https://limitlesstcg.com/decks/list/jp/79463
+5359:9,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,10,metagross excadrill-mega,TAKKE,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79456
+5359:8,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,9,dragapult dudunsparce,ねこまる,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79455
+5359:7,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,8,dragapult blaziken,KISHI,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/72149
+5359:6,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,7,sharpedo-mega toxtricity,まつ,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79454
+5359:5,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,6,kangaskhan-mega ogerpon,オスカー,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79453
+5359:4,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,5,slowking kangaskhan-mega,おたけのこ,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79452
+5359:3,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,4,kangaskhan-mega ogerpon,シキ@むろじむ,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79451
+5359:2,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,3,dragapult dudunsparce,マック,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/72931
+5359:15,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,16,ogerpon raging-bolt,あー,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79462
+5359:14,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,15,dragapult,ガンランス@むろじむ,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79461
+5359:13,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,14,charizard-mega-y charizard-mega-x,nok（ノクです！）,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79460
+5359:12,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,13,dragapult dusknoir,ねいちゃー,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79459
+5359:11,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,12,zoroark,コウタ,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79458
+5359:10,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,11,toxtricity munkidori,Moku@むろじむ,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79457
+5359:1,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,2,lucario-mega-z metagross,RIKU,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79450
+5359:0,2026-12-06,Hokkaido,バトロコミニ苫小牧バイパス店,1,kangaskhan-mega talonflame,マンノーン,https://limitlesstcg.com/tournaments/jp/5359,https://limitlesstcg.com/decks/list/jp/79449
+5358:9,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,10,garchomp roserade,ゆっけ,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79442
+5358:8,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,9,dragapult,アンディ,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/74968
+5358:7,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,8,dragapult dusknoir,なまやつ,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79441
+5358:6,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,7,beedrill dudunsparce,らんたろ,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79440
+5358:5,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,6,excadrill-mega metagross,だもさん,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79439
+5358:4,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,5,metagross excadrill-mega,パパムート,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79438
+5358:3,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,4,dragapult dusknoir,がーん,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79437
+5358:2,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,3,dragapult dudunsparce,イツツキ,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/78993
+5358:15,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,16,lucario-mega lucario-mega-z,シロン,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79448
+5358:14,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,15,dragapult dudunsparce,あねもね,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79447
+5358:13,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,14,spidops mewtwo,メガモクロー,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79446
+5358:12,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,13,ogerpon venusaur-mega,かくぱー,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79445
+5358:11,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,12,garchomp roserade,ねずみぱん,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79444
+5358:10,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,11,metagross excadrill-mega,とらごん,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79443
+5358:1,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,2,dragapult blaziken,うえ,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/79436
+5358:0,2026-12-06,Aichi,カードショップホビビ 豊田VITS店,1,dragapult,カルラ,https://limitlesstcg.com/tournaments/jp/5358,https://limitlesstcg.com/decks/list/jp/74968
+5357:9,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,10,ogerpon arboliva,おちゃこ,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/78822
+5357:8,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,9,ogerpon hydrapple,まめ,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79429
+5357:7,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,8,kangaskhan-mega mew,しげち,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79428
+5357:6,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,7,noctowl flareon,ウェイキー,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/75747
+5357:5,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,6,hydrapple ogerpon,すみっコ,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79427
+5357:4,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,5,zoroark pecharunt,赤城,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79426
+5357:3,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,4,metagross lucario-mega-z,こまりま,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79425
+5357:2,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,3,zoroark pecharunt,あきと,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79424
+5357:15,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,16,lucario-mega-z metagross,タキエ,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79435
+5357:14,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,15,grimmsnarl munkidori,あおちゃん,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79434
+5357:13,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,14,metagross lucario-mega-z,いち。,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79433
+5357:12,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,13,starmie-mega froslass-mega,ストロベリー,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79432
+5357:11,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,12,ogerpon venusaur-mega,さざんか,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79431
+5357:10,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,11,kangaskhan-mega mew,るふ,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79430
+5357:1,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,2,dragapult blaziken,Koh!,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79423
+5357:0,2026-12-06,Saitama,トーナメントセンターバトロコ　川越駅前,1,garchomp roserade,ちはや,https://limitlesstcg.com/tournaments/jp/5357,https://limitlesstcg.com/decks/list/jp/79422
+5356:9,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,10,archaludon dudunsparce,やぶ,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79416
+5356:8,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,9,kangaskhan-mega ogerpon,ZE2,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79415
+5356:7,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,8,garchomp roserade,かいせー,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79414
+5356:6,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,7,meganium-mega ogerpon,オニオン２,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79413
+5356:5,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,6,metagross excadrill-mega,White wave,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79412
+5356:4,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,5,kangaskhan-mega ogerpon,シンゴ,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79411
+5356:3,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,4,slowking kangaskhan-mega,Meni,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79410
+5356:2,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,3,dragapult,LIKORO,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79409
+5356:15,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,16,slowking latias,つな,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79421
+5356:14,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,15,blissey noctowl,いろは,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79420
+5356:13,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,14,greninja dusknoir,m,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79286
+5356:12,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,13,dusknoir kangaskhan-mega,soda,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79419
+5356:11,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,12,banette dudunsparce,ふたつゆ,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79418
+5356:10,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,11,alakazam dudunsparce,紀野 びず,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79417
+5356:1,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,2,toucannon noctowl,タコ焼き,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79408
+5356:0,2026-12-06,Wakayama,BOOKOFF和歌山国体道路店,1,typhlosion,taco,https://limitlesstcg.com/tournaments/jp/5356,https://limitlesstcg.com/decks/list/jp/79407
+5355:9,2026-12-06,Kanagawa,チェルモサード,10,garchomp roserade,tomiken,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79120
+5355:8,2026-12-06,Kanagawa,チェルモサード,9,metagross genesect,こっぷ,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79400
+5355:7,2026-12-06,Kanagawa,チェルモサード,8,lucario-mega hariyama,こーや,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79399
+5355:6,2026-12-06,Kanagawa,チェルモサード,7,slowking kangaskhan-mega,elmo,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79398
+5355:5,2026-12-06,Kanagawa,チェルモサード,6,lucario-mega-z metagross,くりりんず,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79397
+5355:4,2026-12-06,Kanagawa,チェルモサード,5,ogerpon arboliva,はるます,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79396
+5355:3,2026-12-06,Kanagawa,チェルモサード,4,dragapult blaziken,れん,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/73674
+5355:2,2026-12-06,Kanagawa,チェルモサード,3,dragapult dudunsparce,toshi,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/77988
+5355:15,2026-12-06,Kanagawa,チェルモサード,16,lucario-mega lucario-mega-z,HEY,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79406
+5355:14,2026-12-06,Kanagawa,チェルモサード,15,metagross lucario-mega-z,アリシン,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79405
+5355:13,2026-12-06,Kanagawa,チェルモサード,14,metagross excadrill-mega,Endgame,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79404
+5355:12,2026-12-06,Kanagawa,チェルモサード,13,dragapult blaziken,カイン,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79403
+5355:11,2026-12-06,Kanagawa,チェルモサード,12,metagross lucario-mega-z,チャー,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79402
+5355:10,2026-12-06,Kanagawa,チェルモサード,11,lucario-mega dudunsparce,りくぽん,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79401
+5355:1,2026-12-06,Kanagawa,チェルモサード,2,typhlosion drakloak,ちょう,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79395
+5355:0,2026-12-06,Kanagawa,チェルモサード,1,slowking kangaskhan-mega,ひ,https://limitlesstcg.com/tournaments/jp/5355,https://limitlesstcg.com/decks/list/jp/79394
+5354:9,2026-12-06,Shizuoka,トレカステーション領家店,10,garchomp roserade,ハシビロ,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79388
+5354:8,2026-12-06,Shizuoka,トレカステーション領家店,9,dragapult,ぽそや,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/74968
+5354:7,2026-12-06,Shizuoka,トレカステーション領家店,8,dragapult,けんぞう,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79387
+5354:6,2026-12-06,Shizuoka,トレカステーション領家店,7,dragapult blaziken,ストロー,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79386
+5354:5,2026-12-06,Shizuoka,トレカステーション領家店,6,dragapult dudunsparce,みー,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/74860
+5354:4,2026-12-06,Shizuoka,トレカステーション領家店,5,kangaskhan-mega camerupt-mega,ハロハロ,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79385
+5354:3,2026-12-06,Shizuoka,トレカステーション領家店,4,banette sinistcha,にし,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79384
+5354:2,2026-12-06,Shizuoka,トレカステーション領家店,3,kangaskhan-mega rayquaza-mega,かず,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79383
+5354:15,2026-12-06,Shizuoka,トレカステーション領家店,16,ogerpon hydrapple,mutsu,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79393
+5354:14,2026-12-06,Shizuoka,トレカステーション領家店,15,honchkrow porygon2,たいき,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79392
+5354:13,2026-12-06,Shizuoka,トレカステーション領家店,14,greninja-mega dudunsparce,いお,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79391
+5354:12,2026-12-06,Shizuoka,トレカステーション領家店,13,dragapult,けい,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/74968
+5354:11,2026-12-06,Shizuoka,トレカステーション領家店,12,garchomp roserade,とくほのお茶,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79390
+5354:10,2026-12-06,Shizuoka,トレカステーション領家店,11,metagross lucario-mega-z,ユウキ,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79389
+5354:1,2026-12-06,Shizuoka,トレカステーション領家店,2,alakazam dudunsparce,キテレツ,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79382
+5354:0,2026-12-06,Shizuoka,トレカステーション領家店,1,dragapult blaziken,すずらん,https://limitlesstcg.com/tournaments/jp/5354,https://limitlesstcg.com/decks/list/jp/79381
+5353:9,2026-12-06,Aichi,竜星の嵐　名古屋店,10,dragapult dudunsparce,すみれ,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79376
+5353:8,2026-12-06,Aichi,竜星の嵐　名古屋店,9,barbaracle okidogi,こんにちは〜,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79375
+5353:7,2026-12-06,Aichi,竜星の嵐　名古屋店,8,dragapult dudunsparce,内弁Ｋ,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79374
+5353:6,2026-12-06,Aichi,竜星の嵐　名古屋店,7,dragapult,あおせ,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79373
+5353:5,2026-12-06,Aichi,竜星の嵐　名古屋店,6,kangaskhan-mega ogerpon,モン,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79275
+5353:4,2026-12-06,Aichi,竜星の嵐　名古屋店,5,banette dudunsparce,かとし,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79372
+5353:3,2026-12-06,Aichi,竜星の嵐　名古屋店,4,banette sinistcha,シロップ,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79371
+5353:2,2026-12-06,Aichi,竜星の嵐　名古屋店,3,manectric-mega eelektross-mega,庭師,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79370
+5353:15,2026-12-06,Aichi,竜星の嵐　名古屋店,16,lucario-mega dudunsparce,ぱら,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79380
+5353:14,2026-12-06,Aichi,竜星の嵐　名古屋店,15,dragapult blaziken,タカ,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/78310
+5353:13,2026-12-06,Aichi,竜星の嵐　名古屋店,14,lucario-mega-z metagross,ドエス,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79379
+5353:12,2026-12-06,Aichi,竜星の嵐　名古屋店,13,metagross excadrill-mega,キヨ,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79378
+5353:11,2026-12-06,Aichi,竜星の嵐　名古屋店,12,kangaskhan-mega crustle,ほたる,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79377
+5353:10,2026-12-06,Aichi,竜星の嵐　名古屋店,11,dragapult blaziken,Haru,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/78030
+5353:1,2026-12-06,Aichi,竜星の嵐　名古屋店,2,dusknoir diancie-mega,ゆーへい,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79369
+5353:0,2026-12-06,Aichi,竜星の嵐　名古屋店,1,slowking kangaskhan-mega,りっきー,https://limitlesstcg.com/tournaments/jp/5353,https://limitlesstcg.com/decks/list/jp/79368
+5396:9,2026-12-05,Aichi,宝島　高蔵寺店,10,archaludon lucario-mega-z,タッキー,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79952
+5396:8,2026-12-05,Aichi,宝島　高蔵寺店,9,dragapult dudunsparce,つきやま,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/76883
+5396:7,2026-12-05,Aichi,宝島　高蔵寺店,8,dragapult dusknoir,バラン,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/77327
+5396:6,2026-12-05,Aichi,宝島　高蔵寺店,7,banette dhelmise,孫央,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/78023
+5396:5,2026-12-05,Aichi,宝島　高蔵寺店,6,metagross excadrill-mega,こーすけ,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79951
+5396:4,2026-12-05,Aichi,宝島　高蔵寺店,5,dragapult,フェリー,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/78065
+5396:3,2026-12-05,Aichi,宝島　高蔵寺店,4,lucario-mega dudunsparce,とりま,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79950
+5396:2,2026-12-05,Aichi,宝島　高蔵寺店,3,garchomp roserade,ばみ,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79949
+5396:15,2026-12-05,Aichi,宝島　高蔵寺店,16,dragapult dudunsparce,アキト,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/77016
+5396:14,2026-12-05,Aichi,宝島　高蔵寺店,15,starmie-mega froslass-mega,チョー,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79957
+5396:13,2026-12-05,Aichi,宝島　高蔵寺店,14,sharpedo-mega lucario-mega-z,ベイ,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79956
+5396:12,2026-12-05,Aichi,宝島　高蔵寺店,13,kangaskhan-mega slowking,がちょ,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79955
+5396:11,2026-12-05,Aichi,宝島　高蔵寺店,12,dragapult,しの,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79954
+5396:10,2026-12-05,Aichi,宝島　高蔵寺店,11,absol-mega kangaskhan-mega,セイア,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79953
+5396:1,2026-12-05,Aichi,宝島　高蔵寺店,2,banette dudunsparce,エーシュー,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79948
+5396:0,2026-12-05,Aichi,宝島　高蔵寺店,1,greninja froslass-mega,Lize,https://limitlesstcg.com/tournaments/jp/5396,https://limitlesstcg.com/decks/list/jp/79947
+5395:9,2026-12-05,Aichi,宝島　高蔵寺店,10,seaking thwackey,ユメクイ,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79941
+5395:8,2026-12-05,Aichi,宝島　高蔵寺店,9,alakazam dudunsparce,フウガ,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79940
+5395:7,2026-12-05,Aichi,宝島　高蔵寺店,8,metagross lucario-mega-z,さいとー,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79939
+5395:6,2026-12-05,Aichi,宝島　高蔵寺店,7,alakazam dudunsparce,ヒューゴ,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79938
+5395:5,2026-12-05,Aichi,宝島　高蔵寺店,6,dragapult,じょん,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/76654
+5395:4,2026-12-05,Aichi,宝島　高蔵寺店,5,greninja kangaskhan-mega,ぱんぱーす,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79937
+5395:3,2026-12-05,Aichi,宝島　高蔵寺店,4,mew golurk-mega,ノエル,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79936
+5395:2,2026-12-05,Aichi,宝島　高蔵寺店,3,banette dhelmise,オネ,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79935
+5395:15,2026-12-05,Aichi,宝島　高蔵寺店,16,absol-mega-z clefairy,もりお,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79946
+5395:14,2026-12-05,Aichi,宝島　高蔵寺店,15,sharpedo-mega toxtricity,ぎんた,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79945
+5395:13,2026-12-05,Aichi,宝島　高蔵寺店,14,kangaskhan-mega talonflame,カイ,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79944
+5395:12,2026-12-05,Aichi,宝島　高蔵寺店,13,honchkrow porygon2,ナカ,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/73941
+5395:11,2026-12-05,Aichi,宝島　高蔵寺店,12,metagross excadrill-mega,ユキ,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79943
+5395:10,2026-12-05,Aichi,宝島　高蔵寺店,11,lucario-mega hariyama,マイムジョナ,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79942
+5395:1,2026-12-05,Aichi,宝島　高蔵寺店,2,dragapult blaziken,シンヤ,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79934
+5395:0,2026-12-05,Aichi,宝島　高蔵寺店,1,thwackey seaking,koko,https://limitlesstcg.com/tournaments/jp/5395,https://limitlesstcg.com/decks/list/jp/79933
+5394:9,2026-12-05,Chiba,蔦屋書店　茂原店,10,slowking kangaskhan-mega,ニア,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79926
+5394:8,2026-12-05,Chiba,蔦屋書店　茂原店,9,lucario-mega solrock,たけあつ,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79925
+5394:7,2026-12-05,Chiba,蔦屋書店　茂原店,8,dragapult,ひゅー,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/74842
+5394:6,2026-12-05,Chiba,蔦屋書店　茂原店,7,lucario-mega dudunsparce,木山,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79924
+5394:5,2026-12-05,Chiba,蔦屋書店　茂原店,6,dragapult,あさと,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79923
+5394:4,2026-12-05,Chiba,蔦屋書店　茂原店,5,dragapult,カリヲリ,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79387
+5394:3,2026-12-05,Chiba,蔦屋書店　茂原店,4,absol-mega-z mew,じょう,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79922
+5394:2,2026-12-05,Chiba,蔦屋書店　茂原店,3,greninja mew,KEY,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79921
+5394:15,2026-12-05,Chiba,蔦屋書店　茂原店,16,ogerpon kangaskhan-mega,どら,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79932
+5394:14,2026-12-05,Chiba,蔦屋書店　茂原店,15,honchkrow porygon2,こま,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79931
+5394:13,2026-12-05,Chiba,蔦屋書店　茂原店,14,metagross excadrill-mega,きょう,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79930
+5394:12,2026-12-05,Chiba,蔦屋書店　茂原店,13,dusknoir dudunsparce,凱,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79929
+5394:11,2026-12-05,Chiba,蔦屋書店　茂原店,12,crustle munkidori,おじぴー,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79928
+5394:10,2026-12-05,Chiba,蔦屋書店　茂原店,11,ogerpon meganium,丸山Ｖガイエル,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79927
+5394:1,2026-12-05,Chiba,蔦屋書店　茂原店,2,dragapult dudunsparce,とも,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79920
+5394:0,2026-12-05,Chiba,蔦屋書店　茂原店,1,metagross excadrill-mega,みけりゅう,https://limitlesstcg.com/tournaments/jp/5394,https://limitlesstcg.com/decks/list/jp/79919
 5352:7,2026-12-05,Nagasaki,ゲームセンターRX,8,dusknoir lucario-mega-z,kituneco,https://limitlesstcg.com/tournaments/jp/5352,https://limitlesstcg.com/decks/list/jp/79367
 5352:6,2026-12-05,Nagasaki,ゲームセンターRX,7,alakazam dudunsparce,フラー,https://limitlesstcg.com/tournaments/jp/5352,https://limitlesstcg.com/decks/list/jp/79366
 5352:5,2026-12-05,Nagasaki,ゲームセンターRX,6,dragapult dudunsparce,877,https://limitlesstcg.com/tournaments/jp/5352,https://limitlesstcg.com/decks/list/jp/72931
