@@ -369,7 +369,7 @@
       "id": "6adb371e97e21d82e5c6d136",
       "players": 48,
       "organizerId": 1286,
-      "checked": "2026-12-06T02:44:13Z",
+      "checked": "2026-12-17T02:07:58Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -381,7 +381,7 @@
       "id": "6addfc1f91617679e84a08b1",
       "players": 10,
       "organizerId": 2735,
-      "checked": "2026-12-06T02:44:09Z",
+      "checked": "2026-12-17T02:07:53Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -393,7 +393,7 @@
       "id": "6ade2be597e21d82e5c6ee90",
       "players": 4,
       "organizerId": 506,
-      "checked": "2026-12-06T02:44:04Z",
+      "checked": "2026-12-17T02:07:49Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -405,7 +405,7 @@
       "id": "6addaf4091617679e84a069f",
       "players": 79,
       "organizerId": 2610,
-      "checked": "2026-12-06T02:44:00Z",
+      "checked": "2026-12-17T02:07:45Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -417,7 +417,7 @@
       "id": "6add66cd91617679e84a054b",
       "players": 4,
       "organizerId": 1063,
-      "checked": "2026-12-06T02:43:56Z",
+      "checked": "2026-12-17T02:07:40Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -429,7 +429,7 @@
       "id": "6ad769248a8383117e3f002a",
       "players": 34,
       "organizerId": 1049,
-      "checked": "2026-12-06T02:43:51Z",
+      "checked": "2026-12-17T02:07:36Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -441,7 +441,7 @@
       "id": "6adc422e91617679e849fa05",
       "players": 125,
       "organizerId": 2623,
-      "checked": "2026-12-06T02:43:47Z",
+      "checked": "2026-12-17T02:07:31Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -453,7 +453,7 @@
       "id": "6ad61a09115c12b73a5a7953",
       "players": 23,
       "organizerId": 362,
-      "checked": "2026-12-06T02:43:42Z",
+      "checked": "2026-12-17T02:07:26Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -465,7 +465,7 @@
       "id": "6a7c9e2ecdc0391d7fa64abd",
       "players": 12,
       "organizerId": 2782,
-      "checked": "2026-12-06T02:43:38Z",
+      "checked": "2026-12-17T02:07:22Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -477,7 +477,7 @@
       "id": "6ad6cdde115c12b73a5a8251",
       "players": 169,
       "organizerId": 2226,
-      "checked": "2026-12-06T02:43:33Z",
+      "checked": "2026-12-17T02:07:17Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -489,7 +489,7 @@
       "id": "6adb597f97e21d82e5c6d2b8",
       "players": 9,
       "organizerId": 2309,
-      "checked": "2026-12-06T02:43:29Z",
+      "checked": "2026-12-17T02:07:13Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -501,7 +501,7 @@
       "id": "6adb36e497e21d82e5c6d134",
       "players": 35,
       "organizerId": 1286,
-      "checked": "2026-12-06T02:43:24Z",
+      "checked": "2026-12-17T02:07:08Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -513,7 +513,7 @@
       "id": "6adceca791617679e84a0023",
       "players": 11,
       "organizerId": 2807,
-      "checked": "2026-12-06T02:43:20Z",
+      "checked": "2026-12-17T02:07:04Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -537,7 +537,7 @@
       "id": "6abe8331880ed327106e0e64",
       "players": 143,
       "organizerId": 2315,
-      "checked": "2026-12-06T02:43:15Z",
+      "checked": "2026-12-17T02:06:59Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -549,7 +549,7 @@
       "id": "6acd1b598a8383117e3ea4e2",
       "players": 16,
       "organizerId": 1710,
-      "checked": "2026-12-06T02:43:06Z",
+      "checked": "2026-12-17T02:06:50Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -561,7 +561,7 @@
       "id": "6adc41b997e21d82e5c6df40",
       "players": 64,
       "organizerId": 2623,
-      "checked": "2026-12-06T02:43:02Z",
+      "checked": "2026-12-17T02:06:46Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -573,7 +573,7 @@
       "id": "6adc93f497e21d82e5c6e04d",
       "players": 9,
       "organizerId": 2485,
-      "checked": "2026-12-06T02:42:57Z",
+      "checked": "2026-12-17T02:06:41Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -585,7 +585,7 @@
       "id": "6adc8f7197e21d82e5c6e02d",
       "players": 6,
       "organizerId": 2485,
-      "checked": "2026-12-06T02:42:53Z",
+      "checked": "2026-12-17T02:06:37Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -597,7 +597,7 @@
       "id": "6ada22fc8a8383117e3f161b",
       "players": 12,
       "organizerId": 2555,
-      "checked": "2026-12-06T02:42:48Z",
+      "checked": "2026-12-17T02:06:33Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -609,7 +609,7 @@
       "id": "6adc17d797e21d82e5c6dbd5",
       "players": 18,
       "organizerId": 2612,
-      "checked": "2026-12-06T02:42:44Z",
+      "checked": "2026-12-17T02:06:28Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -621,7 +621,7 @@
       "id": "6aceb2328a8383117e3eb45e",
       "players": 397,
       "organizerId": 349,
-      "checked": "2026-12-06T02:42:39Z",
+      "checked": "2026-12-17T02:06:24Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -633,7 +633,7 @@
       "id": "6ac412d9245696afb35170f1",
       "players": 17,
       "organizerId": 2843,
-      "checked": "2026-12-06T02:42:09Z",
+      "checked": "2026-12-17T02:06:15Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -645,7 +645,7 @@
       "id": "6adab10d97e21d82e5c6cf02",
       "players": 12,
       "organizerId": 2791,
-      "checked": "2026-12-06T02:42:34Z",
+      "checked": "2026-12-17T02:06:19Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -669,7 +669,7 @@
       "id": "6ad61dca8a8383117e3ef228",
       "players": 13,
       "organizerId": 224,
-      "checked": "2026-12-06T02:41:34Z",
+      "checked": "2026-12-17T02:06:10Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -681,7 +681,7 @@
       "id": "6ad41fc3115c12b73a5a69d1",
       "players": 16,
       "organizerId": 2612,
-      "checked": "2026-12-06T02:41:05Z",
+      "checked": "2026-12-17T02:06:06Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -693,7 +693,7 @@
       "id": "6ad7bc87115c12b73a5a87e9",
       "players": 92,
       "organizerId": 2705,
-      "checked": "2026-12-06T02:40:32Z",
+      "checked": "2026-12-17T02:05:57Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -705,7 +705,7 @@
       "id": "6ad6492f8a8383117e3ef464",
       "players": 13,
       "organizerId": 2831,
-      "checked": "2026-12-06T02:40:27Z",
+      "checked": "2026-12-17T02:05:53Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -717,7 +717,7 @@
       "id": "6ad2cd48115c12b73a5a5b25",
       "players": 9,
       "organizerId": 2679,
-      "checked": "2026-12-06T02:40:23Z",
+      "checked": "2026-12-17T02:05:48Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -765,7 +765,7 @@
       "id": "6ad246a7115c12b73a5a53f4",
       "players": 75,
       "organizerId": 2603,
-      "checked": "2026-12-06T02:40:19Z",
+      "checked": "2026-12-17T02:05:44Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -777,7 +777,7 @@
       "id": "6aa2d276a4272c53be64cfe7",
       "players": 26,
       "organizerId": 2579,
-      "checked": "2026-12-06T02:40:14Z",
+      "checked": "2026-12-17T02:05:39Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -789,7 +789,7 @@
       "id": "6a95d12aabb9482237504c8e",
       "players": 13,
       "organizerId": 196,
-      "checked": "2026-12-06T02:40:10Z",
+      "checked": "2026-12-17T02:05:35Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -801,7 +801,7 @@
       "id": "6ad6745a8a8383117e3ef801",
       "players": 95,
       "organizerId": 2583,
-      "checked": "2026-12-06T02:40:05Z",
+      "checked": "2026-12-17T02:05:30Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -825,7 +825,7 @@
       "id": "6a8888dc5a3071409557622b",
       "players": 21,
       "organizerId": 1073,
-      "checked": "2026-12-06T02:40:01Z",
+      "checked": "2026-12-17T02:05:26Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -837,7 +837,7 @@
       "id": "6ac0875985920e4d2536288c",
       "players": 79,
       "organizerId": 1659,
-      "checked": "2026-12-06T02:39:56Z",
+      "checked": "2026-12-17T02:05:21Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -849,7 +849,7 @@
       "id": "6ad1795c8a8383117e3ecc4f",
       "players": 5,
       "organizerId": 1689,
-      "checked": "2026-12-06T02:36:08Z",
+      "checked": "2026-12-17T02:01:33Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -873,7 +873,7 @@
       "id": "6ad581ac8a8383117e3eefa1",
       "players": 6,
       "organizerId": 2667,
-      "checked": "2026-12-06T02:39:52Z",
+      "checked": "2026-12-17T02:05:17Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -897,7 +897,7 @@
       "id": "6ada2f36115c12b73a5a9a48",
       "players": 9,
       "organizerId": 2306,
-      "checked": "2026-12-06T02:35:55Z",
+      "checked": "2026-12-17T02:01:29Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -909,7 +909,7 @@
       "id": "6ad92350115c12b73a5a9419",
       "players": 109,
       "organizerId": 1727,
-      "checked": "2026-12-06T02:35:50Z",
+      "checked": "2026-12-17T02:01:24Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -921,7 +921,7 @@
       "id": "6ad117b08a8383117e3ec72a",
       "players": 26,
       "organizerId": 2714,
-      "checked": "2026-12-06T02:35:46Z",
+      "checked": "2026-12-17T02:01:20Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -945,7 +945,7 @@
       "id": "6ad246458a8383117e3ed09b",
       "players": 32,
       "organizerId": 2603,
-      "checked": "2026-12-06T02:35:41Z",
+      "checked": "2026-12-17T02:01:15Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -957,7 +957,7 @@
       "id": "6ad9be60115c12b73a5a9789",
       "players": 17,
       "organizerId": 2073,
-      "checked": "2026-12-06T02:35:37Z",
+      "checked": "2026-12-17T02:01:11Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -969,7 +969,7 @@
       "id": "6ad18d0f8a8383117e3ecce9",
       "players": 17,
       "organizerId": 2679,
-      "checked": "2026-12-06T02:35:32Z",
+      "checked": "2026-12-17T02:01:06Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -981,7 +981,7 @@
       "id": "6ad2d3e18a8383117e3ed889",
       "players": 197,
       "organizerId": 35,
-      "checked": "2026-12-06T02:35:28Z",
+      "checked": "2026-12-17T02:01:02Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -993,7 +993,7 @@
       "id": "6ad5cd4a115c12b73a5a7809",
       "players": 7,
       "organizerId": 622,
-      "checked": "2026-12-06T02:35:23Z",
+      "checked": "2026-12-17T02:00:57Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -1005,7 +1005,7 @@
       "id": "6ad9f271115c12b73a5a9811",
       "players": 8,
       "organizerId": 2485,
-      "checked": "2026-12-06T02:35:18Z",
+      "checked": "2026-12-17T02:00:53Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -1305,7 +1305,7 @@
       "id": "6ad752e9115c12b73a5a841e",
       "players": 13,
       "organizerId": 2773,
-      "checked": "2026-12-06T02:39:02Z",
+      "checked": "2026-12-17T02:03:19Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -1317,7 +1317,7 @@
       "id": "6ad305c18a8383117e3edae8",
       "players": 11,
       "organizerId": 2612,
-      "checked": "2026-12-06T02:38:58Z",
+      "checked": "2026-12-17T02:03:11Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -1329,7 +1329,7 @@
       "id": "6ad2e5d38a8383117e3ed989",
       "players": 6,
       "organizerId": 2227,
-      "checked": "2026-12-06T02:38:53Z",
+      "checked": "2026-12-17T02:03:07Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -1389,9 +1389,9 @@
       "id": "6ad6ac698a8383117e3efb5f",
       "players": 16,
       "organizerId": 2142,
-      "checked": "2026-12-05T03:13:09Z",
-      "failures": 1,
-      "retry_after": 1797435987
+      "checked": "2026-12-17T01:58:27Z",
+      "failures": 0,
+      "retry_after": 0
     },
     "6ad288e2115c12b73a5a57d6": {
       "game": "PTCG",
@@ -1401,9 +1401,9 @@
       "id": "6ad288e2115c12b73a5a57d6",
       "players": 31,
       "organizerId": 2689,
-      "checked": "2026-12-05T03:13:04Z",
-      "failures": 1,
-      "retry_after": 1797435963
+      "checked": "2026-12-17T01:58:20Z",
+      "failures": 0,
+      "retry_after": 0
     },
     "6aad83bde905c1db68744611": {
       "game": "PTCG",
@@ -1857,7 +1857,7 @@
       "id": "6ace6c698a8383117e3eb1a5",
       "players": 102,
       "organizerId": 2603,
-      "checked": "2026-12-06T02:34:42Z",
+      "checked": "2026-12-17T02:00:17Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -1929,7 +1929,7 @@
       "id": "6a8888b378baaa6d1c2253b2",
       "players": 25,
       "organizerId": 1073,
-      "checked": "2026-12-06T02:35:14Z",
+      "checked": "2026-12-17T02:00:49Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -1941,7 +1941,7 @@
       "id": "6ad1f5728a8383117e3ecdd7",
       "players": 72,
       "organizerId": 2623,
-      "checked": "2026-12-06T02:35:10Z",
+      "checked": "2026-12-17T02:00:44Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -1965,7 +1965,7 @@
       "id": "6ac0873d85920e4d2536288a",
       "players": 71,
       "organizerId": 1659,
-      "checked": "2026-12-06T02:39:38Z",
+      "checked": "2026-12-17T02:05:04Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -1978,8 +1978,8 @@
       "players": 12,
       "organizerId": 2142,
       "checked": "2026-12-06T02:39:34Z",
-      "failures": 0,
-      "retry_after": 0
+      "failures": 1,
+      "retry_after": 1797494694
     },
     "6acd936a8a8383117e3eac3c": {
       "game": "PTCG",
@@ -2373,7 +2373,7 @@
       "id": "6accac288a8383117e3ea165",
       "players": 126,
       "organizerId": 2623,
-      "checked": "2026-12-06T02:35:05Z",
+      "checked": "2026-12-17T02:00:39Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -2385,7 +2385,7 @@
       "id": "6ac3bf1a85920e4d25364635",
       "players": 74,
       "organizerId": 2720,
-      "checked": "2026-12-06T02:35:00Z",
+      "checked": "2026-12-17T02:00:35Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9345,7 +9345,7 @@
       "id": "6adbd20d91617679e849f3d5",
       "players": 4,
       "organizerId": 2571,
-      "checked": "2026-12-06T02:40:36Z",
+      "checked": "2026-12-17T02:06:01Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9381,7 +9381,7 @@
       "id": "6ae30b1380a8f79408d20ae1",
       "players": 12,
       "organizerId": 2485,
-      "checked": "2026-12-06T02:38:45Z",
+      "checked": "2026-12-17T02:02:58Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9393,7 +9393,7 @@
       "id": "6adb37aa91617679e849ec44",
       "players": 13,
       "organizerId": 1286,
-      "checked": "2026-12-06T02:38:49Z",
+      "checked": "2026-12-17T02:03:02Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9537,7 +9537,7 @@
       "id": "6adcb3fc97e21d82e5c6e221",
       "players": 6,
       "organizerId": 2485,
-      "checked": "2026-12-06T02:43:11Z",
+      "checked": "2026-12-17T02:06:55Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9549,7 +9549,7 @@
       "id": "6aa2d284a4272c53be64cfe9",
       "players": 63,
       "organizerId": 2579,
-      "checked": "2026-12-06T02:44:53Z",
+      "checked": "2026-12-17T02:08:44Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9561,7 +9561,7 @@
       "id": "6a95d139abb9482237504c8f",
       "players": 64,
       "organizerId": 196,
-      "checked": "2026-12-06T02:44:58Z",
+      "checked": "2026-12-17T02:08:48Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9574,8 +9574,8 @@
       "players": 31,
       "organizerId": 2601,
       "checked": "2026-12-06T02:45:02Z",
-      "failures": 0,
-      "retry_after": 0
+      "failures": 1,
+      "retry_after": 1797494950
     },
     "6ae3f7e080a8f79408d21598": {
       "game": "PTCG",
@@ -9586,8 +9586,8 @@
       "players": 62,
       "organizerId": 2623,
       "checked": "2026-12-06T02:45:06Z",
-      "failures": 0,
-      "retry_after": 0
+      "failures": 1,
+      "retry_after": 1797494973
     },
     "6a8888f678baaa6d1c2253b8": {
       "game": "PTCG",
@@ -9729,7 +9729,7 @@
       "id": "6ae1874622fd412b92a4e852",
       "players": 100,
       "organizerId": 2623,
-      "checked": "2026-12-06T02:38:40Z",
+      "checked": "2026-12-17T02:02:53Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9849,7 +9849,7 @@
       "id": "6aad6751e905c1db68744467",
       "players": 39,
       "organizerId": 2819,
-      "checked": "2026-12-06T02:44:40Z",
+      "checked": "2026-12-17T02:08:24Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9861,7 +9861,7 @@
       "id": "6ae4e2320d00101b48bf2841",
       "players": 14,
       "organizerId": 2837,
-      "checked": "2026-12-06T02:44:22Z",
+      "checked": "2026-12-17T02:08:07Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9873,7 +9873,7 @@
       "id": "6adec8a697e21d82e5c6f55b",
       "players": 18,
       "organizerId": 2612,
-      "checked": "2026-12-06T02:44:26Z",
+      "checked": "2026-12-17T02:08:11Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9885,7 +9885,7 @@
       "id": "6ae4ff31ae67092a4073f4ae",
       "players": 6,
       "organizerId": 90,
-      "checked": "2026-12-06T02:44:18Z",
+      "checked": "2026-12-17T02:08:02Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9897,7 +9897,7 @@
       "id": "6ae20ea422fd412b92a4ea20",
       "players": 32,
       "organizerId": 2831,
-      "checked": "2026-12-06T02:44:31Z",
+      "checked": "2026-12-17T02:08:15Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9909,7 +9909,7 @@
       "id": "6ae12aba80a8f79408d1fb59",
       "players": 13,
       "organizerId": 2025,
-      "checked": "2026-12-06T02:44:48Z",
+      "checked": "2026-12-17T02:08:39Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -9921,7 +9921,7 @@
       "id": "6ad41c1d115c12b73a5a69bd",
       "players": 109,
       "organizerId": 2612,
-      "checked": "2026-12-06T02:36:13Z",
+      "checked": "2026-12-17T02:01:38Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -10065,7 +10065,7 @@
       "id": "6adbf92297e21d82e5c6da88",
       "players": 8,
       "organizerId": 2679,
-      "checked": "2026-12-06T02:44:35Z",
+      "checked": "2026-12-17T02:08:20Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -10293,7 +10293,7 @@
       "id": "6ae516470d00101b48bf2ac8",
       "players": 9,
       "organizerId": 438,
-      "checked": "2026-12-06T02:44:44Z",
+      "checked": "2026-12-17T02:08:29Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -10485,7 +10485,7 @@
       "id": "6aec292de94eae0f94747b54",
       "players": 16,
       "organizerId": 2485,
-      "checked": "2026-12-06T02:34:47Z",
+      "checked": "2026-12-17T02:00:21Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -10497,7 +10497,7 @@
       "id": "6aebbe7d0c463890f304b76e",
       "players": 35,
       "organizerId": 2226,
-      "checked": "2026-12-06T02:34:51Z",
+      "checked": "2026-12-17T02:00:26Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -10509,7 +10509,7 @@
       "id": "6ad97ee5115c12b73a5a9707",
       "players": 128,
       "organizerId": 2568,
-      "checked": "2026-12-06T02:34:56Z",
+      "checked": "2026-12-17T02:00:30Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -10773,7 +10773,7 @@
       "id": "6ae4ccc50d00101b48bf267c",
       "players": 117,
       "organizerId": 35,
-      "checked": "2026-12-06T02:39:43Z",
+      "checked": "2026-12-17T02:05:08Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -10941,7 +10941,7 @@
       "id": "6aecf49d0c463890f304c333",
       "players": 22,
       "organizerId": 438,
-      "checked": "2026-12-06T02:39:47Z",
+      "checked": "2026-12-17T02:05:12Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11709,7 +11709,7 @@
       "id": "6aa2d29aab080c8c95800250",
       "players": 35,
       "organizerId": 2579,
-      "checked": "2026-12-06T02:37:55Z",
+      "checked": "2026-12-17T02:02:09Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11721,7 +11721,7 @@
       "id": "6a95d16a629039f77d8a6af9",
       "players": 59,
       "organizerId": 196,
-      "checked": "2026-12-06T02:38:00Z",
+      "checked": "2026-12-17T02:02:13Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11733,7 +11733,7 @@
       "id": "6af62161dcbca32da6c4fac4",
       "players": 19,
       "organizerId": 1216,
-      "checked": "2026-12-06T02:38:04Z",
+      "checked": "2026-12-17T02:02:17Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11745,7 +11745,7 @@
       "id": "6af029dec931f53978d96287",
       "players": 27,
       "organizerId": 2601,
-      "checked": "2026-12-06T02:38:09Z",
+      "checked": "2026-12-17T02:02:22Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11757,7 +11757,7 @@
       "id": "6a8e3e4d7a62de813013f4db",
       "players": 17,
       "organizerId": 1073,
-      "checked": "2026-12-06T02:38:13Z",
+      "checked": "2026-12-17T02:02:26Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11769,7 +11769,7 @@
       "id": "6ac0879885920e4d2536288f",
       "players": 78,
       "organizerId": 1659,
-      "checked": "2026-12-06T02:38:18Z",
+      "checked": "2026-12-17T02:02:31Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11781,7 +11781,7 @@
       "id": "6adf71f322fd412b92a4d3c1",
       "players": 27,
       "organizerId": 2512,
-      "checked": "2026-12-06T02:38:22Z",
+      "checked": "2026-12-17T02:02:35Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11793,7 +11793,7 @@
       "id": "6af38e6500d53a11f5b90976",
       "players": 139,
       "organizerId": 2518,
-      "checked": "2026-12-06T02:38:31Z",
+      "checked": "2026-12-17T02:02:44Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11805,7 +11805,7 @@
       "id": "6af6068c00d53a11f5b92335",
       "players": 4,
       "organizerId": 2520,
-      "checked": "2026-12-06T02:38:26Z",
+      "checked": "2026-12-17T02:02:40Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -11817,7 +11817,7 @@
       "id": "6af5caf2dcbca32da6c4f35e",
       "players": 10,
       "organizerId": 2667,
-      "checked": "2026-12-06T02:38:35Z",
+      "checked": "2026-12-17T02:02:49Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -12117,7 +12117,7 @@
       "id": "6aee92c8e99f3235a75e2a71",
       "players": 12,
       "organizerId": 2679,
-      "checked": "2026-12-06T02:37:33Z",
+      "checked": "2026-12-17T02:01:46Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -12129,7 +12129,7 @@
       "id": "6aee451ee99f3235a75e276a",
       "players": 16,
       "organizerId": 2612,
-      "checked": "2026-12-06T02:37:38Z",
+      "checked": "2026-12-17T02:01:51Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -12153,7 +12153,7 @@
       "id": "6aee7fa6c931f53978d9533d",
       "players": 18,
       "organizerId": 2025,
-      "checked": "2026-12-06T02:37:42Z",
+      "checked": "2026-12-17T02:01:55Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -12177,7 +12177,7 @@
       "id": "6af46b5bdcbca32da6c4e368",
       "players": 75,
       "organizerId": 1778,
-      "checked": "2026-12-06T02:37:46Z",
+      "checked": "2026-12-17T02:02:00Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -12189,7 +12189,7 @@
       "id": "6af26654c931f53978d97c9b",
       "players": 101,
       "organizerId": 2603,
-      "checked": "2026-12-06T02:37:51Z",
+      "checked": "2026-12-17T02:02:04Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -12381,7 +12381,7 @@
       "id": "6af6695fdcbca32da6c4ff7c",
       "players": 72,
       "organizerId": 2623,
-      "checked": "2026-12-06T02:37:29Z",
+      "checked": "2026-12-17T02:01:42Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -13065,7 +13065,7 @@
       "id": "6b01864dada8eea1c94cf768",
       "players": 8,
       "organizerId": 2485,
-      "checked": "2026-12-06T02:39:20Z",
+      "checked": "2026-12-17T02:04:05Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -13077,7 +13077,7 @@
       "id": "6affa0be9c256f7bbd2405a2",
       "players": 14,
       "organizerId": 2485,
-      "checked": "2026-12-06T02:39:25Z",
+      "checked": "2026-12-17T02:04:09Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -13090,8 +13090,8 @@
       "players": 355,
       "organizerId": 349,
       "checked": "2026-12-06T02:39:29Z",
-      "failures": 0,
-      "retry_after": 0
+      "failures": 1,
+      "retry_after": 1797494671
     },
     "6af66e2500d53a11f5b92930": {
       "game": "PTCG",
@@ -13101,7 +13101,7 @@
       "id": "6af66e2500d53a11f5b92930",
       "players": 99,
       "organizerId": 2705,
-      "checked": "2026-12-06T02:34:38Z",
+      "checked": "2026-12-17T02:00:12Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -13221,7 +13221,7 @@
       "id": "6b01048bada8eea1c94cf2c3",
       "players": 11,
       "organizerId": 2603,
-      "checked": "2026-12-06T02:39:07Z",
+      "checked": "2026-12-17T02:03:23Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -13233,7 +13233,7 @@
       "id": "6adf7d1822fd412b92a4d43f",
       "players": 117,
       "organizerId": 2315,
-      "checked": "2026-12-06T02:39:11Z",
+      "checked": "2026-12-17T02:03:40Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -13245,7 +13245,7 @@
       "id": "6b01c601e0b5cca158bba86a",
       "players": 11,
       "organizerId": 2826,
-      "checked": "2026-12-06T02:39:16Z",
+      "checked": "2026-12-17T02:03:54Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -14205,7 +14205,7 @@
       "id": "6ae7cdb30d00101b48bf4383",
       "players": 6,
       "organizerId": 2345,
-      "checked": "2026-12-06T02:34:29Z",
+      "checked": "2026-12-17T02:00:08Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -14409,7 +14409,7 @@
       "id": "6b060728ada8eea1c94d1fac",
       "players": 217,
       "organizerId": 35,
-      "checked": "2026-12-06T02:34:02Z",
+      "checked": "2026-12-17T01:58:41Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -14421,7 +14421,7 @@
       "id": "6b0d1e5fada8eea1c94d5e63",
       "players": 8,
       "organizerId": 622,
-      "checked": "2026-12-06T02:34:06Z",
+      "checked": "2026-12-17T01:58:58Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -14434,8 +14434,8 @@
       "players": 10,
       "organizerId": 2485,
       "checked": "2026-12-06T02:34:11Z",
-      "failures": 0,
-      "retry_after": 0
+      "failures": 1,
+      "retry_after": 1797494360
     },
     "6b0d5056e0b5cca158bc09f9": {
       "game": "PTCG",
@@ -14446,8 +14446,8 @@
       "players": 69,
       "organizerId": 2623,
       "checked": "2026-12-06T02:34:15Z",
-      "failures": 0,
-      "retry_after": 0
+      "failures": 1,
+      "retry_after": 1797494383
     },
     "6b0cf249e0b5cca158bc090b": {
       "game": "PTCG",
@@ -14457,7 +14457,7 @@
       "id": "6b0cf249e0b5cca158bc090b",
       "players": 10,
       "organizerId": 2485,
-      "checked": "2026-12-06T02:34:19Z",
+      "checked": "2026-12-17T01:59:59Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -14469,7 +14469,7 @@
       "id": "6b04a114ada8eea1c94d12fc",
       "players": 299,
       "organizerId": 2518,
-      "checked": "2026-12-06T02:34:24Z",
+      "checked": "2026-12-17T02:00:03Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -15441,7 +15441,7 @@
       "id": "6b0ef167e0b5cca158bc19f1",
       "players": 218,
       "organizerId": 2518,
-      "checked": "2026-12-16T09:41:53Z",
+      "checked": "2026-12-17T01:58:11Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -15897,7 +15897,7 @@
       "id": "6b03b214ada8eea1c94d09af",
       "players": 21,
       "organizerId": 2512,
-      "checked": "2026-12-16T09:39:33Z",
+      "checked": "2026-12-17T01:57:53Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -15909,7 +15909,7 @@
       "id": "6b19886e10f9412be58b9268",
       "players": 18,
       "organizerId": 2689,
-      "checked": "2026-12-16T09:39:37Z",
+      "checked": "2026-12-17T01:57:58Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -15921,7 +15921,7 @@
       "id": "6b147a6d75e96b8a5f620270",
       "players": 108,
       "organizerId": 2518,
-      "checked": "2026-12-16T09:39:42Z",
+      "checked": "2026-12-17T01:58:02Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -15933,7 +15933,7 @@
       "id": "6b16dcc510f9412be58b7d5d",
       "players": 13,
       "organizerId": 2667,
-      "checked": "2026-12-16T09:39:47Z",
+      "checked": "2026-12-17T01:58:07Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16077,7 +16077,7 @@
       "id": "6b1b021b13afd1a67454817a",
       "players": 14,
       "organizerId": 1031,
-      "checked": "2026-12-16T09:38:40Z",
+      "checked": "2026-12-17T01:57:05Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16089,7 +16089,7 @@
       "id": "6b134cc8e0b5cca158bc4044",
       "players": 69,
       "organizerId": 2819,
-      "checked": "2026-12-16T09:38:45Z",
+      "checked": "2026-12-17T01:57:09Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16101,7 +16101,7 @@
       "id": "6b14283e7af758ea4ced0e9e",
       "players": 9,
       "organizerId": 2612,
-      "checked": "2026-12-16T09:35:39Z",
+      "checked": "2026-12-17T01:55:08Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16113,7 +16113,7 @@
       "id": "6b1c63c20b0fde77631db936",
       "players": 21,
       "organizerId": 377,
-      "checked": "2026-12-16T09:38:50Z",
+      "checked": "2026-12-17T01:57:13Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16125,7 +16125,7 @@
       "id": "6b192afa13afd1a674547394",
       "players": 62,
       "organizerId": 1778,
-      "checked": "2026-12-16T09:38:54Z",
+      "checked": "2026-12-17T01:57:18Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16137,7 +16137,7 @@
       "id": "6b197ae813afd1a67454752d",
       "players": 21,
       "organizerId": 46,
-      "checked": "2026-12-16T09:38:59Z",
+      "checked": "2026-12-17T01:57:22Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16149,7 +16149,7 @@
       "id": "6aa2d2cbab080c8c95800255",
       "players": 79,
       "organizerId": 2579,
-      "checked": "2026-12-16T09:39:04Z",
+      "checked": "2026-12-17T01:57:27Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16161,7 +16161,7 @@
       "id": "6b071375e0b5cca158bbd34b",
       "players": 14,
       "organizerId": 2877,
-      "checked": "2026-12-16T09:39:09Z",
+      "checked": "2026-12-17T01:57:31Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16173,7 +16173,7 @@
       "id": "6b1547297af758ea4ced18b8",
       "players": 19,
       "organizerId": 2601,
-      "checked": "2026-12-16T09:39:13Z",
+      "checked": "2026-12-17T01:57:36Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16185,7 +16185,7 @@
       "id": "6b16af2110f9412be58b7c41",
       "players": 104,
       "organizerId": 2623,
-      "checked": "2026-12-16T09:39:18Z",
+      "checked": "2026-12-17T01:57:40Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16197,7 +16197,7 @@
       "id": "6ab0e8b9e905c1db68746c07",
       "players": 18,
       "organizerId": 1073,
-      "checked": "2026-12-16T09:39:23Z",
+      "checked": "2026-12-17T01:57:44Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16209,7 +16209,7 @@
       "id": "6ac087fb245696afb3514d7f",
       "players": 72,
       "organizerId": 1659,
-      "checked": "2026-12-16T09:39:28Z",
+      "checked": "2026-12-17T01:57:49Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16221,7 +16221,7 @@
       "id": "6a690411937230b102d47bb2",
       "players": 54,
       "organizerId": 1777,
-      "checked": "2026-12-16T09:37:37Z",
+      "checked": "2026-12-17T01:56:07Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16233,7 +16233,7 @@
       "id": "6b15c0f213afd1a674545aa8",
       "players": 22,
       "organizerId": 2843,
-      "checked": "2026-12-16T09:37:42Z",
+      "checked": "2026-12-17T01:56:11Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16245,7 +16245,7 @@
       "id": "6b143d4575e96b8a5f61ff5d",
       "players": 95,
       "organizerId": 212,
-      "checked": "2026-12-16T09:37:47Z",
+      "checked": "2026-12-17T01:56:15Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16257,7 +16257,7 @@
       "id": "6b1b74be13afd1a67454864b",
       "players": 118,
       "organizerId": 2705,
-      "checked": "2026-12-16T09:37:52Z",
+      "checked": "2026-12-17T01:56:20Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16269,7 +16269,7 @@
       "id": "6b1429827af758ea4ced0ea9",
       "players": 12,
       "organizerId": 2612,
-      "checked": "2026-12-16T09:37:57Z",
+      "checked": "2026-12-17T01:56:24Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16281,7 +16281,7 @@
       "id": "6b1c9e960b0fde77631dbbe9",
       "players": 29,
       "organizerId": 2838,
-      "checked": "2026-12-16T09:33:38Z",
+      "checked": "2026-12-17T01:52:28Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16293,7 +16293,7 @@
       "id": "6b1d522c0b0fde77631dc39c",
       "players": 10,
       "organizerId": 2571,
-      "checked": "2026-12-16T09:33:43Z",
+      "checked": "2026-12-17T01:52:33Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16305,7 +16305,7 @@
       "id": "6b1de0b1d3a8bbad636687aa",
       "players": 11,
       "organizerId": 2612,
-      "checked": "2026-12-16T09:33:48Z",
+      "checked": "2026-12-17T01:52:37Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16317,7 +16317,7 @@
       "id": "6b1c20820b0fde77631db5e8",
       "players": 31,
       "organizerId": 1216,
-      "checked": "2026-12-16T09:38:01Z",
+      "checked": "2026-12-17T01:56:29Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16329,7 +16329,7 @@
       "id": "6b1d3cd5d3a8bbad63667fe4",
       "players": 10,
       "organizerId": 2485,
-      "checked": "2026-12-16T09:38:06Z",
+      "checked": "2026-12-17T01:56:33Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16341,7 +16341,7 @@
       "id": "6b16af5010f9412be58b7c42",
       "players": 26,
       "organizerId": 2623,
-      "checked": "2026-12-16T09:38:11Z",
+      "checked": "2026-12-17T01:56:38Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16353,7 +16353,7 @@
       "id": "6b118f80e0b5cca158bc2d2b",
       "players": 12,
       "organizerId": 1710,
-      "checked": "2026-12-16T09:38:20Z",
+      "checked": "2026-12-17T01:56:47Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16365,7 +16365,7 @@
       "id": "6b160def10f9412be58b7892",
       "players": 25,
       "organizerId": 362,
-      "checked": "2026-12-16T09:38:16Z",
+      "checked": "2026-12-17T01:56:42Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16377,7 +16377,7 @@
       "id": "6affe6e5e0b5cca158bb96c0",
       "players": 448,
       "organizerId": 349,
-      "checked": "2026-12-16T09:38:26Z",
+      "checked": "2026-12-17T01:56:51Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16389,7 +16389,7 @@
       "id": "6b1bd8cfd3a8bbad636670b0",
       "players": 89,
       "organizerId": 2603,
-      "checked": "2026-12-16T09:38:31Z",
+      "checked": "2026-12-17T01:56:56Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16401,7 +16401,7 @@
       "id": "6b1c12a30b0fde77631db5a5",
       "players": 12,
       "organizerId": 2485,
-      "checked": "2026-12-16T09:38:35Z",
+      "checked": "2026-12-17T01:57:00Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16413,7 +16413,7 @@
       "id": "6b163dc213afd1a674545dbd",
       "players": 274,
       "organizerId": 2518,
-      "checked": "2026-12-16T09:35:50Z",
+      "checked": "2026-12-17T01:55:13Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16425,7 +16425,7 @@
       "id": "6b1d81fdd3a8bbad63668367",
       "players": 52,
       "organizerId": 2838,
-      "checked": "2026-12-16T09:35:58Z",
+      "checked": "2026-12-17T01:55:18Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16437,7 +16437,7 @@
       "id": "6b1eb9c7d3a8bbad63668e59",
       "players": 6,
       "organizerId": 2735,
-      "checked": "2026-12-16T09:36:03Z",
+      "checked": "2026-12-17T01:55:22Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16449,7 +16449,7 @@
       "id": "6b0f3707ada8eea1c94d7168",
       "players": 13,
       "organizerId": 2309,
-      "checked": "2026-12-16T09:36:39Z",
+      "checked": "2026-12-17T01:55:26Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16461,7 +16461,7 @@
       "id": "6b1daf8f0b0fde77631dc8ec",
       "players": 7,
       "organizerId": 2533,
-      "checked": "2026-12-16T09:36:44Z",
+      "checked": "2026-12-17T01:55:31Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16473,7 +16473,7 @@
       "id": "6b1e86c40b0fde77631dcec8",
       "players": 9,
       "organizerId": 2485,
-      "checked": "2026-12-16T09:36:48Z",
+      "checked": "2026-12-17T01:55:35Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16485,7 +16485,7 @@
       "id": "6b16d76110f9412be58b7d34",
       "players": 33,
       "organizerId": 1049,
-      "checked": "2026-12-16T09:36:53Z",
+      "checked": "2026-12-17T01:55:40Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16497,7 +16497,7 @@
       "id": "6b1d4f8e0b0fde77631dc395",
       "players": 120,
       "organizerId": 2623,
-      "checked": "2026-12-16T09:36:58Z",
+      "checked": "2026-12-17T01:55:44Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16509,7 +16509,7 @@
       "id": "6b1cf8600b0fde77631dc0d0",
       "players": 13,
       "organizerId": 2555,
-      "checked": "2026-12-16T09:37:03Z",
+      "checked": "2026-12-17T01:55:49Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16521,7 +16521,7 @@
       "id": "6b16734b10f9412be58b7b29",
       "players": 27,
       "organizerId": 1611,
-      "checked": "2026-12-16T09:37:08Z",
+      "checked": "2026-12-17T01:55:53Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16533,7 +16533,7 @@
       "id": "6b105dfdada8eea1c94d784a",
       "players": 42,
       "organizerId": 2622,
-      "checked": "2026-12-16T09:37:13Z",
+      "checked": "2026-12-17T01:55:57Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16545,7 +16545,7 @@
       "id": "6ae813feae67092a4074110d",
       "players": 101,
       "organizerId": 2303,
-      "checked": "2026-12-16T09:37:18Z",
+      "checked": "2026-12-17T01:56:02Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16557,7 +16557,7 @@
       "id": "6b17891010f9412be58b8710",
       "players": 128,
       "organizerId": 349,
-      "checked": "2026-12-16T09:33:53Z",
+      "checked": "2026-12-17T01:52:41Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16569,7 +16569,7 @@
       "id": "6b20804bd3a8bbad63669e89",
       "players": 35,
       "organizerId": 2226,
-      "checked": "2026-12-16T09:33:58Z",
+      "checked": "2026-12-17T01:52:46Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16581,7 +16581,7 @@
       "id": "6b0de7b8ada8eea1c94d668a",
       "players": 53,
       "organizerId": 2152,
-      "checked": "2026-12-16T09:34:03Z",
+      "checked": "2026-12-17T01:52:50Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16593,7 +16593,7 @@
       "id": "6b1c55700b0fde77631db850",
       "players": 25,
       "organizerId": 2689,
-      "checked": "2026-12-16T09:34:08Z",
+      "checked": "2026-12-17T01:52:55Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16606,8 +16606,8 @@
       "players": 59,
       "organizerId": 2579,
       "checked": "2026-12-16T09:34:12Z",
-      "failures": 0,
-      "retry_after": 0
+      "failures": 1,
+      "retry_after": 1797493996
     },
     "6b202a0cd3a8bbad63669926": {
       "game": "PTCG",
@@ -16617,7 +16617,7 @@
       "id": "6b202a0cd3a8bbad63669926",
       "players": 28,
       "organizerId": 2791,
-      "checked": "2026-12-16T09:34:17Z",
+      "checked": "2026-12-17T01:53:23Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16629,7 +16629,7 @@
       "id": "6b134ab1e0b5cca158bc4034",
       "players": 41,
       "organizerId": 2819,
-      "checked": "2026-12-16T09:34:22Z",
+      "checked": "2026-12-17T01:53:36Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16641,7 +16641,7 @@
       "id": "6b12a490e0b5cca158bc36f1",
       "players": 9,
       "organizerId": 2856,
-      "checked": "2026-12-16T09:34:27Z",
+      "checked": "2026-12-17T01:53:47Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16653,7 +16653,7 @@
       "id": "6b171bcf10f9412be58b811e",
       "players": 205,
       "organizerId": 145,
-      "checked": "2026-12-16T09:34:32Z",
+      "checked": "2026-12-17T01:53:51Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16665,7 +16665,7 @@
       "id": "6b1d99e5d3a8bbad636684c4",
       "players": 29,
       "organizerId": 2612,
-      "checked": "2026-12-16T09:34:37Z",
+      "checked": "2026-12-17T01:54:08Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16677,7 +16677,7 @@
       "id": "6b1f04b30b0fde77631dd526",
       "players": 117,
       "organizerId": 36,
-      "checked": "2026-12-16T09:34:45Z",
+      "checked": "2026-12-17T01:54:16Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16690,8 +16690,8 @@
       "players": 211,
       "organizerId": 35,
       "checked": "2026-12-16T09:34:57Z",
-      "failures": 0,
-      "retry_after": 0
+      "failures": 1,
+      "retry_after": 1797494079
     },
     "6b104228e0b5cca158bc22c9": {
       "game": "PTCG",
@@ -16701,7 +16701,7 @@
       "id": "6b104228e0b5cca158bc22c9",
       "players": 52,
       "organizerId": 1380,
-      "checked": "2026-12-16T09:35:05Z",
+      "checked": "2026-12-17T01:54:55Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16713,7 +16713,7 @@
       "id": "6b1f9bf50b0fde77631ddb40",
       "players": 11,
       "organizerId": 622,
-      "checked": "2026-12-16T09:35:13Z",
+      "checked": "2026-12-17T01:54:59Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16725,7 +16725,7 @@
       "id": "6b1d5029d3a8bbad636680ab",
       "players": 113,
       "organizerId": 2623,
-      "checked": "2026-12-16T09:35:24Z",
+      "checked": "2026-12-17T01:55:04Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16749,7 +16749,7 @@
       "id": "6b20cfacd3a8bbad6366a31e",
       "players": 116,
       "organizerId": 2720,
-      "checked": "2026-12-16T09:32:35Z",
+      "checked": "2026-12-17T01:51:30Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16761,7 +16761,7 @@
       "id": "6b045bbeada8eea1c94d0d70",
       "players": 34,
       "organizerId": 2512,
-      "checked": "2026-12-16T09:32:40Z",
+      "checked": "2026-12-17T01:51:34Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16773,7 +16773,7 @@
       "id": "6b21d9cfd3a8bbad6366ac6b",
       "players": 8,
       "organizerId": 2500,
-      "checked": "2026-12-16T09:32:45Z",
+      "checked": "2026-12-17T01:51:39Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16785,7 +16785,7 @@
       "id": "6b1b152510f9412be58ba0a4",
       "players": 7,
       "organizerId": 2102,
-      "checked": "2026-12-16T09:32:54Z",
+      "checked": "2026-12-17T01:51:48Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16797,7 +16797,7 @@
       "id": "6b2167220b0fde77631deb1e",
       "players": 159,
       "organizerId": 2227,
-      "checked": "2026-12-16T09:32:50Z",
+      "checked": "2026-12-17T01:51:43Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16809,7 +16809,7 @@
       "id": "6b1d9c78d3a8bbad636684e4",
       "players": 24,
       "organizerId": 2612,
-      "checked": "2026-12-16T09:33:04Z",
+      "checked": "2026-12-17T01:51:57Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16821,7 +16821,7 @@
       "id": "6b21b4270b0fde77631dee38",
       "players": 10,
       "organizerId": 2306,
-      "checked": "2026-12-16T09:32:59Z",
+      "checked": "2026-12-17T01:51:52Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16833,7 +16833,7 @@
       "id": "6b202d66d3a8bbad63669960",
       "players": 9,
       "organizerId": 2612,
-      "checked": "2026-12-16T09:33:09Z",
+      "checked": "2026-12-17T01:52:01Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16845,7 +16845,7 @@
       "id": "6b1f554d0b0fde77631dda10",
       "players": 9,
       "organizerId": 2227,
-      "checked": "2026-12-16T09:33:13Z",
+      "checked": "2026-12-17T01:52:06Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16857,7 +16857,7 @@
       "id": "6b213550d3a8bbad6366a4e5",
       "players": 126,
       "organizerId": 2698,
-      "checked": "2026-12-16T09:33:18Z",
+      "checked": "2026-12-17T01:52:10Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16869,7 +16869,7 @@
       "id": "6b198fde13afd1a6745475a1",
       "players": 29,
       "organizerId": 2679,
-      "checked": "2026-12-16T09:33:28Z",
+      "checked": "2026-12-17T01:52:19Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16881,7 +16881,7 @@
       "id": "6b2112560b0fde77631de9d2",
       "players": 91,
       "organizerId": 2583,
-      "checked": "2026-12-16T09:33:23Z",
+      "checked": "2026-12-17T01:52:15Z",
       "failures": 0,
       "retry_after": 0
     },
@@ -16893,23 +16893,143 @@
       "id": "6b1d5091d3a8bbad636680b0",
       "players": 119,
       "organizerId": 2623,
-      "checked": "2026-12-16T09:33:33Z",
+      "checked": "2026-12-17T01:52:24Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6b20aefc0b0fde77631de80b": {
+      "game": "PTCG",
+      "name": "🏆 Domino Arena Cup S01.T04 [CL]",
+      "date": "2026-12-17T00:00:00.000Z",
+      "format": "STANDARD",
+      "id": "6b20aefc0b0fde77631de80b",
+      "players": 7,
+      "organizerId": 2791,
+      "checked": "2026-12-17T01:50:50Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6b22f75b0b0fde77631df7c2": {
+      "game": "PTCG",
+      "name": "Torneo Pebeton #16",
+      "date": "2026-12-16T21:00:00.000Z",
+      "format": "STANDARD",
+      "id": "6b22f75b0b0fde77631df7c2",
+      "players": 14,
+      "organizerId": 377,
+      "checked": "2026-12-17T01:50:54Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6b1ecb4b0b0fde77631dd1ba": {
+      "game": "PTCG",
+      "name": "TAVERNA LEAGUE - OFFSEASON #2",
+      "date": "2026-12-16T20:00:00.000Z",
+      "format": "STANDARD",
+      "id": "6b1ecb4b0b0fde77631dd1ba",
+      "players": 25,
+      "organizerId": 2703,
+      "checked": "2026-12-17T01:50:59Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6b22b53cd3a8bbad6366b134": {
+      "game": "PTCG",
+      "name": "Redraftowa Liga Pokemon TCG - 16.12.2026",
+      "date": "2026-12-16T19:05:00.000Z",
+      "format": "STANDARD",
+      "id": "6b22b53cd3a8bbad6366b134",
+      "players": 7,
+      "organizerId": 2735,
+      "checked": "2026-12-17T01:51:03Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6b1a03e810f9412be58b9a23": {
+      "game": "PTCG",
+      "name": "Amyverse PTCG Live Weekly #26 💛 Cash Prize!",
+      "date": "2026-12-16T19:00:00.000Z",
+      "format": "STANDARD",
+      "id": "6b1a03e810f9412be58b9a23",
+      "players": 140,
+      "organizerId": 2679,
+      "checked": "2026-12-17T01:51:08Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6b226def0b0fde77631df22e": {
+      "game": "PTCG",
+      "name": "Circuito TCG #9 | Z2 Gaming",
+      "date": "2026-12-16T17:30:00.000Z",
+      "format": "STANDARD",
+      "id": "6b226def0b0fde77631df22e",
+      "players": 65,
+      "organizerId": 2585,
+      "checked": "2026-12-17T01:51:12Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6b1f25340b0fde77631dd6a2": {
+      "game": "PTCG",
+      "name": "Moscow Play Night #36",
+      "date": "2026-12-16T16:30:00.000Z",
+      "format": "STANDARD",
+      "id": "6b1f25340b0fde77631dd6a2",
+      "players": 12,
+      "organizerId": 362,
+      "checked": "2026-12-17T01:51:17Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6b0713bce0b5cca158bbd34d": {
+      "game": "PTCG",
+      "name": "V1 Delta Reign Online Tournament #4",
+      "date": "2026-12-16T12:00:00.000Z",
+      "format": "STANDARD",
+      "id": "6b0713bce0b5cca158bbd34d",
+      "players": 20,
+      "organizerId": 2877,
+      "checked": "2026-12-17T01:51:21Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6b1d50a50b0fde77631dc399": {
+      "game": "PTCG",
+      "name": "SEASAC League Challenge #4 (SEASON 7) [50 CODES]",
+      "date": "2026-12-16T11:30:00.000Z",
+      "format": "STANDARD",
+      "id": "6b1d50a50b0fde77631dc399",
+      "players": 116,
+      "organizerId": 2623,
+      "checked": "2026-12-17T01:51:26Z",
+      "failures": 0,
+      "retry_after": 0
+    },
+    "6af3c1c400d53a11f5b90c4b": {
+      "game": "PTCG",
+      "name": "🇧🇷 Liga Padrão 2026",
+      "date": "2026-12-06T00:00:00.000Z",
+      "format": "STANDARD",
+      "id": "6af3c1c400d53a11f5b90c4b",
+      "players": 16,
+      "organizerId": 78,
+      "checked": "2026-12-17T01:58:15Z",
       "failures": 0,
       "retry_after": 0
     }
   },
   "season_boundary_seen": true,
   "last_sync": {
-    "at_utc": "2026-12-16T09:51:23Z",
-    "saved_matches": 167016,
+    "at_utc": "2026-12-17T02:09:33Z",
+    "saved_matches": 167869,
     "oldest_match_date": "2026-09-01",
-    "newest_match_date": "2026-12-16",
-    "discovered_tournaments": 1408,
-    "checked_tournaments": 1405,
+    "newest_match_date": "2026-12-17",
+    "discovered_tournaments": 1418,
+    "checked_tournaments": 1415,
     "pending_tournaments": 3,
-    "latest_cutoff_jst": "2026-12-10",
+    "latest_cutoff_jst": "2026-12-11",
     "latest_pending_tournaments": 0,
-    "successful_tournaments": 175,
-    "failed_tournaments": 4
+    "successful_tournaments": 185,
+    "failed_tournaments": 8
   }
 }
